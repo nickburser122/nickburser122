@@ -1,22 +1,52 @@
-Second account.
+An Android launcher and three browser tools: visit planning, typing practice and random data. No file is uploaded.
 
-- [Tacit](https://github.com/nickburser122/tacit) — launcher: apps, files, settings and snippets in one field
-- [Cadence](https://alt-plan-maker.vercel.app) — builds visit rotations for facility teams
-- [Tarq](https://typing-practice-wine-eta.vercel.app) — typing trainer in English and Arabic, one html file
-- [Daleel](https://460-prices.vercel.app) — searches 2,714 price-list records, each with a source
-- [randomizer](https://github.com/nickburser122/randomizer) — passwords, fake tables, picks, dice rolls and palettes
+### [Tacit](https://github.com/nickburser122/tacit)
 
-<details>
-<summary>what they do not do</summary>
+Android launcher: one field opens apps, contacts, files, settings screens and snippets, with Arabic-aware search.
 
-- Tacit asks for contacts, phone calls and all files; no INTERNET permission is declared
-- Tarq sets connect-src 'none'; Tarq and randomizer make no network calls
-- Cadence and Daleel load Google Fonts from a CDN
-- Cadence plans are good results, not proven optima; the 1.5x quarter-plan target is not met
-- Tacit runs in CI on Android 14, 15 and 16 emulators; none of the 35 device checks is ticked
-- randomizer builds a seeded table without the cryptographic generator, so it is not for secrets
-- progress and settings stay in localStorage, per browser and per device
-- the rest: [AG Search](https://ag-search.vercel.app) · [Bayan](https://bayan-mauve.vercel.app) · [Duckbench](https://duckbench.vercel.app) · [Waymark](https://waymark-hazel.vercel.app) · [lx-search-svg](https://github.com/nickburser122/lx-search-svg) · [newlist-svg](https://github.com/nickburser122/newlist-svg) · [msar](https://github.com/nickburser122/msar) · [letters](https://github.com/nickburser122/letters) · [visit-tracker](https://github.com/nickburser122/visit-tracker) · [daftar](https://github.com/nickburser122/daftar) · [MIzan](https://github.com/nickburser122/MIzan) · [rushed-plan](https://github.com/nickburser122/rushed-plan) · [To-Do](https://github.com/nickburser122/To-Do) · [entity-tracker](https://github.com/nickburser122/entity-tracker) · [entity-viewer](https://github.com/nickburser122/entity-viewer) · [roi-calculator](https://github.com/nickburser122/roi-calculator) · [tacit-web](https://github.com/nickburser122/tacit-web) · [icleaner](https://github.com/nickburser122/icleaner) · [simple-font-maker](https://github.com/nickburser122/simple-font-maker) · [basic-cover](https://github.com/nickburser122/basic-cover) · [survival-mirror2](https://github.com/nickburser122/survival-mirror2) · [sloppy-bird](https://github.com/nickburser122/sloppy-bird) · [app-launcher](https://github.com/nickburser122/app-launcher)
-</details>
+- Network: none. No INTERNET permission is declared, and `RepoRulesTest` fails the build if one appears. The web prefixes `ddg`, `g`, `w`, `yt` and `map` open the query in the browser.
+- Permissions: read contacts, call phone, all files access, read storage on Android 12L and below, hidden profiles, biometrics, set alarm and delete packages.
+- Storage: settings, pins and hidden items in SharedPreferences. Snippets in `files/snippets.csv`. Clipboard history in `files/clips.bin`, encrypted with a key in the Android Keystore. The folders granted with Choose folders.
+- Limits: full file search needs All files access, and `Android/data`, `Android/obb`, other apps' private storage and cloud-only files cannot be searched. It finds Settings screens, not individual toggles. It saves the clipboard each time it is opened, and copies made in between are missed. There is no internet: no currency rates, search suggestions or update checks.
+- Checked 2026-11-27: the Android CI run on the current commit passed. It runs unit tests, lint and device tests on Android 14, 15 and 16 emulators, and compares two release builds byte for byte.
+- Not checked: a real phone. None of the 35 on-device checks in `docs/HANDOFF.md` is ticked. `SettingsApplyTest` failed once in each of three milestones and passed on re-run; the cause is not found.
+- Source: [nickburser122/tacit](https://github.com/nickburser122/tacit)
 
-<sub>[main](https://github.com/datakid)</sub>
+### [Cadence](https://alt-plan-maker.vercel.app)
+
+Builds visit rotations for teams visiting facilities, in English and Arabic.
+
+- Network: fetches `data/complete_data.json` from its own origin, and fonts from fonts.googleapis.com and fonts.gstatic.com. A history file is fetched only when `data/app-config.json` names one.
+- Storage: everything in localStorage under `mauvine.v2.*`. Histories above 20,000 rows are trimmed.
+- Limits: the solver uses simulated annealing, so a plan is a good result and not a proven optimum. The 1.5x quarter-plan speed target is not met. Not installable; no service worker.
+- Checked 2026-11-28: `node tests/run.js all` passes 53 of 53. The 40 golden runs reproduce identically. The open-seat lower bound is tight on 79 of 83 instances that have one, and the solver never beats it across 120 random instances.
+- Not checked: optimality beyond open seats and rest conflicts. The HTML test pages and `tests/ui-check.py`.
+- Source: [nickburser122/alt-plan-maker](https://github.com/nickburser122/alt-plan-maker)
+
+### [Tarq](https://typing-practice-wine-eta.vercel.app)
+
+Typing trainer in English and Arabic, built into one `index.html`.
+
+- Network: none. The Content Security Policy sets `connect-src 'none'`, and the build fails on `fetch`, `XMLHttpRequest`, `sendBeacon` and `WebSocket` in the source.
+- Storage: progress and settings in localStorage (`tarq:settings`, `tarq:data`, `tarq:custom`, `tarq:lease`, `tarq:backup`, `tarq:backup-v4`), per browser and per device.
+- Limits: on a Mac, Arabic uses the Arabic 101 layout with the Physical keys input mode, and the hints for the number row and shifted symbols follow Arabic 101 because the app has no verified key table for them. Not installable; no service worker.
+- Checked 2026-11-28: `npm test` passes 192 of 192 in Node. `npm run check` reports the module boundaries intact, and `npm run build` succeeds.
+- Not checked: lessons with real typists; they are compared on simulated typists only.
+- Source: [nickburser122/typing-practice](https://github.com/nickburser122/typing-practice)
+
+### [randomizer](https://github.com/nickburser122/randomizer)
+
+Makes passwords, fake-data tables, random picks, dice rolls, tokens, color palettes and placeholder text.
+
+- Network: none. The page makes no network calls; fonts and the word list are in the file.
+- Storage: settings, saved pick lists and the last 40 results in localStorage (`rz-*` keys), per browser and per device. Password results only when that is turned on. Served over http(s), a service worker caches the page for offline use.
+- Limits: passwords use the browser's cryptographic generator; a seeded table or lorem text does not, so neither is for secrets. Tables run to 100,000 rows, and above 2,000 rows Copy and Save wait until generation finishes. Spaces in a dice formula are ignored, so `2d6 3` reads as `2d63`. The interface is English, Spanish, French and German, and the Spanish, French and German text has no native-speaker review.
+- Checked 2026-11-28: `npm test` passes 116 of 116 in Node. `npm run smoke` passes 52 of 52 in headless Chromium, including an axe-core audit with no violations on any tab in either theme.
+- Not checked: a real screen reader. The hosted build in the real host; it is tested against a model of the host's limits.
+- Source: [nickburser122/randomizer](https://github.com/nickburser122/randomizer)
+
+---
+
+The code is written with AI models. The Checked and Not checked lines state how far each tool was verified.
+
+[All repositories](https://github.com/nickburser122?tab=repositories) · [datakid](https://github.com/datakid)
