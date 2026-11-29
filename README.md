@@ -56,4 +56,4 @@ Makes passwords, fake-data tables, random picks, dice rolls, tokens, color palet
 
 The code is written with AI models. The Checked and Not checked lines state how far each tool was verified.
 
-[All repositories](https://github.com/nickburser122?tab=repositories) · [datakid](https://github.com/datakid)
+[All repositories](https://github.com/nickburser122?tab=repositories) · Main account: [datakid](https://github.com/datakid)
