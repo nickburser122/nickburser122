@@ -1,3 +1,10 @@
+<a href="https://datakid.github.io/datakid/">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/grid-dark.svg">
+<img src="assets/grid-light.svg" alt="A grid of bars; open the interactive version" width="100%">
+</picture>
+</a>
+
 An Android launcher and three browser tools: visit planning, typing practice and random data. No file is uploaded.
 
 ### [Tacit](https://github.com/nickburser122/tacit)
