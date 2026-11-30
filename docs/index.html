@@ -127,6 +127,24 @@ footer p{margin:0 0 8px}
 
 <article class="tool">
 <div class="name">
+<h2><a href="https://waymark-hazel.vercel.app">Waymark</a></h2>
+<span class="host">waymark-hazel.vercel.app</span>
+</div>
+<div class="facts">
+<p class="what">A care-routing and clinic-flow tool. Every feature runs through one shared six-stage pipeline: demand, capacity, queue, gate or risk, score, decision.</p>
+<dl>
+<dt>Network</dt><dd>None. The code names no external host, and the fonts are files in the repository.</dd>
+<dt>Storage</dt><dd>View, modes, theme and parameters in localStorage (<code>waymark.v3</code>). The eleven data tables, quarantine copies of data that failed validation, and the decision ledger in IndexedDB. The ledger keeps at most 5,000 entries, newest first, and no patient names unless switched on.</dd>
+<dt>Limits</dt><dd>It must be served over HTTP, because modules and the batch worker do not load from <code>file://</code>. Uploads are limited to 5 MB per file, 10,000 patients, 1,000 facilities and 200 stations. Not installable; no service worker.</dd>
+<dt>Checked</dt><dd><time datetime="2026-11-30">2026-11-30</time>. <code>npm test</code> passes 137 of 137 in Node, and <code>tests.html</code> passes 137 of 137 in headless Chromium.</dd>
+<dt class="gap">Not checked</dt><dd>The Chromium suites <code>npm run regression</code>, <code>a11y</code> and <code>perf</code>.</dd>
+<dt>Source</dt><dd><a href="https://github.com/nickburser122/Waymark">nickburser122/Waymark</a></dd>
+</dl>
+</div>
+</article>
+
+<article class="tool">
+<div class="name">
 <h2><a href="https://alt-plan-maker.vercel.app">Cadence</a></h2>
 <span class="host">alt-plan-maker.vercel.app</span>
 </div>
@@ -139,6 +157,74 @@ footer p{margin:0 0 8px}
 <dt>Checked</dt><dd><time datetime="2026-11-28">2026-11-28</time>. <code>node tests/run.js all</code> passes 53 of 53. The 40 golden runs reproduce identically. The open-seat lower bound is tight on 79 of 83 instances that have one, and the solver never beats it across 120 random instances.</dd>
 <dt class="gap">Not checked</dt><dd>Optimality beyond open seats and rest conflicts. The HTML test pages and <code>tests/ui-check.py</code>.</dd>
 <dt>Source</dt><dd><a href="https://github.com/nickburser122/alt-plan-maker">nickburser122/alt-plan-maker</a></dd>
+</dl>
+</div>
+</article>
+
+<article class="tool">
+<div class="name">
+<h2><a href="https://460-prices.vercel.app">Daleel</a></h2>
+<span class="host">460-prices.vercel.app</span>
+</div>
+<div class="facts">
+<p class="what">Searches 2,714 records from Egypt's Health Insurance Organization price lists (decrees 460/2024 and 996/2020), with a source and a confidence score on every amount.</p>
+<dl>
+<dt>Network</dt><dd>Loads Google Fonts. The price data are files served from its own origin.</dd>
+<dt>Storage</dt><dd>The estimate, tier and language in localStorage (<code>daleel.*</code>).</dd>
+<dt>Limits</dt><dd>Beneficiary co-payments outside radiology are not covered, because decrees 282/1975 and 769/2009 were not provided. Meal prices, dye unit prices and the issue date of decree 460 are not in the source. Not installable; no service worker.</dd>
+<dt>Checked</dt><dd><time datetime="2026-11-30">2026-11-30</time>. The page loads in headless Chromium with no script error, and a search returns results. The repository has no tests; its README lists data checks without a date.</dd>
+<dt>Source</dt><dd><a href="https://github.com/nickburser122/460-prices">nickburser122/460-prices</a></dd>
+</dl>
+</div>
+</article>
+
+<article class="tool">
+<div class="name">
+<h2><a href="https://ag-search.vercel.app">AG Search</a></h2>
+<span class="host">ag-search.vercel.app</span>
+</div>
+<div class="facts">
+<p class="what">Typo-tolerant lookup over 1,121 formulary items: 977 free and 144 paid with a patient contribution.</p>
+<dl>
+<dt>Network</dt><dd>Loads Google Fonts. The formulary is a file served from its own origin.</dd>
+<dt>Storage</dt><dd>The theme, pins, recents and the parsed free list in localStorage (<code>ag.*</code>). A service worker caches the app for offline use after the first visit.</dd>
+<dt>Limits</dt><dd>The data is the formulary file bundled with the app, and prices cannot be edited inside it. Some paid items are priced as 50% of the supply price instead of an amount.</dd>
+<dt>Checked</dt><dd><time datetime="2026-11-30">2026-11-30</time>. The page loads in headless Chromium with no script error, and a search returns results. The repository has no tests.</dd>
+<dt>Source</dt><dd><a href="https://github.com/nickburser122/AG-search">nickburser122/AG-search</a></dd>
+</dl>
+</div>
+</article>
+
+<article class="tool">
+<div class="name">
+<h2><a href="https://bayan-mauve.vercel.app">Bayan</a></h2>
+<span class="host">bayan-mauve.vercel.app</span>
+</div>
+<div class="facts">
+<p class="what">Analyses health-insurance pharmacy cost reports from xlsx, xls and xlsm files, in Arabic.</p>
+<dl>
+<dt>Network</dt><dd>Loads Google Fonts. The app's own code makes no request, so files are read in the browser and not uploaded.</dd>
+<dt>Storage</dt><dd>Group-by and export preferences, saved views and the الموازنة tags in localStorage (<code>bayan.*</code>).</dd>
+<dt>Limits</dt><dd>The interface is Arabic and right-to-left only. A header mapping is not remembered per file layout, and filters are not kept in saved views. Not installable; no service worker.</dd>
+<dt>Checked</dt><dd><time datetime="2026-11-30">2026-11-30</time>. The page loads in headless Chromium with no script error. The repository has no tests.</dd>
+<dt>Source</dt><dd><a href="https://github.com/nickburser122/bayan">nickburser122/bayan</a></dd>
+</dl>
+</div>
+</article>
+
+<article class="tool">
+<div class="name">
+<h2><a href="https://duckbench.vercel.app">Duckbench</a></h2>
+<span class="host">duckbench.vercel.app</span>
+</div>
+<div class="facts">
+<p class="what">Cleans, reshapes, joins and exports CSV, Excel and Parquet files in two engines: Full (DuckDB-WASM, every transform) and Express (Arquero, common transforms, CSV and Excel only).</p>
+<dl>
+<dt>Network</dt><dd>Loads DuckDB-WASM and Arquero from cdn.jsdelivr.net. It calls registry.npmjs.org for the latest DuckDB version when asked, and extensions.duckdb.org when Full first needs an extension. The page's security policy blocks Custom SQL steps from reaching any other site.</dd>
+<dt>Storage</dt><dd>The session, pipelines and source files in IndexedDB. The theme and the Express engine choice in localStorage.</dd>
+<dt>Limits</dt><dd>Full downloads DuckDB-WASM at run time, so its first load needs a connection. There is no service worker, so the page does not work offline. Not installable.</dd>
+<dt>Checked</dt><dd>No run is recorded. <code>selftest.html</code> needs the CDN downloads, and a run for this page could not load DuckDB.</dd>
+<dt>Source</dt><dd><a href="https://github.com/nickburser122/duckbench">nickburser122/duckbench</a></dd>
 </dl>
 </div>
 </article>
