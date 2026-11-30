@@ -73,6 +73,42 @@ footer p{margin:0 0 8px}
 
 <article class="tool">
 <div class="name">
+<h2><a href="https://github.com/nickburser122/randomizer">randomizer</a></h2>
+<span class="host">github.com/nickburser122/randomizer</span>
+</div>
+<div class="facts">
+<p class="what">Makes passwords, fake-data tables, random picks, dice rolls, tokens, color palettes and placeholder text.</p>
+<dl>
+<dt>Network</dt><dd>None. The page makes no network calls; fonts and the word list are in the file.</dd>
+<dt>Storage</dt><dd>Settings, saved pick lists and the last 40 results in localStorage (<code>rz-*</code> keys), per browser and per device. Password results only when that is turned on. Served over http(s), a service worker caches the page for offline use.</dd>
+<dt>Limits</dt><dd>Passwords use the browser's cryptographic generator; a seeded table or lorem text does not, so neither is for secrets. Tables run to 100,000 rows, and above 2,000 rows Copy and Save wait until generation finishes. Spaces in a dice formula are ignored, so <code>2d6 3</code> reads as <code>2d63</code>. The interface is English, Spanish, French and German, and the Spanish, French and German text has no native-speaker review.</dd>
+<dt>Checked</dt><dd><time datetime="2026-11-28">2026-11-28</time>. <code>npm test</code> passes 116 of 116 in Node. <code>npm run smoke</code> passes 52 of 52 in headless Chromium, including an axe-core audit with no violations on any tab in either theme.</dd>
+<dt class="gap">Not checked</dt><dd>A real screen reader. The hosted build in the real host; it is tested against a model of the host's limits.</dd>
+<dt>Source</dt><dd><a href="https://github.com/nickburser122/randomizer">nickburser122/randomizer</a></dd>
+</dl>
+</div>
+</article>
+
+<article class="tool">
+<div class="name">
+<h2><a href="https://github.com/nickburser122/reaction-time-lite">Reaction Time</a></h2>
+<span class="host">github.com/nickburser122/reaction-time-lite</span>
+</div>
+<div class="facts">
+<p class="what">Trainer for reaction speed and memory with ten tests: reaction, go/no-go, choice, Stroop, aim, timing, sequence, digits, grid and order.</p>
+<dl>
+<dt>Network</dt><dd>None. Every request goes to the app's own origin, and the fonts are local files.</dd>
+<dt>Storage</dt><dd>Scores in localStorage under <code>reaction-time.v1</code>, the last 200 runs per test, and the skin and theme choice. A service worker caches the app for offline use over HTTPS. Erase records on the index removes the scores after a second click, and Export downloads them as JSON.</dd>
+<dt>Limits</dt><dd>English only. There is no sound test, because audio output latency differs too much between devices to compare. Runs under 80% accuracy are not recorded in Go / No-Go, Choice and Stroop. Records stay in the browser they were made in.</dd>
+<dt>Checked</dt><dd><time datetime="2026-11-30">2026-11-30</time>. The index and all ten test pages load in headless Chromium with no script error, and every request goes to the page's own origin.</dd>
+<dt class="gap">Not checked</dt><dd>The scoring and timing accuracy of any test; the repository has no tests.</dd>
+<dt>Source</dt><dd><a href="https://github.com/nickburser122/reaction-time-lite">nickburser122/reaction-time-lite</a></dd>
+</dl>
+</div>
+</article>
+
+<article class="tool">
+<div class="name">
 <h2><a href="https://alt-plan-maker.vercel.app">Cadence</a></h2>
 <span class="host">alt-plan-maker.vercel.app</span>
 </div>
@@ -103,24 +139,6 @@ footer p{margin:0 0 8px}
 <dt>Checked</dt><dd><time datetime="2026-11-28">2026-11-28</time>. <code>npm test</code> passes 192 of 192 in Node. <code>npm run check</code> reports the module boundaries intact, and <code>npm run build</code> succeeds.</dd>
 <dt class="gap">Not checked</dt><dd>Lessons with real typists; they are compared on simulated typists only.</dd>
 <dt>Source</dt><dd><a href="https://github.com/nickburser122/typing-practice">nickburser122/typing-practice</a></dd>
-</dl>
-</div>
-</article>
-
-<article class="tool">
-<div class="name">
-<h2><a href="https://github.com/nickburser122/randomizer">randomizer</a></h2>
-<span class="host">github.com/nickburser122/randomizer</span>
-</div>
-<div class="facts">
-<p class="what">Makes passwords, fake-data tables, random picks, dice rolls, tokens, color palettes and placeholder text.</p>
-<dl>
-<dt>Network</dt><dd>None. The page makes no network calls; fonts and the word list are in the file.</dd>
-<dt>Storage</dt><dd>Settings, saved pick lists and the last 40 results in localStorage (<code>rz-*</code> keys), per browser and per device. Password results only when that is turned on. Served over http(s), a service worker caches the page for offline use.</dd>
-<dt>Limits</dt><dd>Passwords use the browser's cryptographic generator; a seeded table or lorem text does not, so neither is for secrets. Tables run to 100,000 rows, and above 2,000 rows Copy and Save wait until generation finishes. Spaces in a dice formula are ignored, so <code>2d6 3</code> reads as <code>2d63</code>. The interface is English, Spanish, French and German, and the Spanish, French and German text has no native-speaker review.</dd>
-<dt>Checked</dt><dd><time datetime="2026-11-28">2026-11-28</time>. <code>npm test</code> passes 116 of 116 in Node. <code>npm run smoke</code> passes 52 of 52 in headless Chromium, including an axe-core audit with no violations on any tab in either theme.</dd>
-<dt class="gap">Not checked</dt><dd>A real screen reader. The hosted build in the real host; it is tested against a model of the host's limits.</dd>
-<dt>Source</dt><dd><a href="https://github.com/nickburser122/randomizer">nickburser122/randomizer</a></dd>
 </dl>
 </div>
 </article>

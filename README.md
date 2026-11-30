@@ -19,6 +19,28 @@ Android launcher: one field opens apps, contacts, files, settings screens and sn
 - Not checked: a real phone. None of the 35 on-device checks in `docs/HANDOFF.md` is ticked. `SettingsApplyTest` failed once in each of three milestones and passed on re-run; the cause is not found.
 - Source: [nickburser122/tacit](https://github.com/nickburser122/tacit)
 
+### [randomizer](https://github.com/nickburser122/randomizer)
+
+Makes passwords, fake-data tables, random picks, dice rolls, tokens, color palettes and placeholder text.
+
+- Network: none. The page makes no network calls; fonts and the word list are in the file.
+- Storage: settings, saved pick lists and the last 40 results in localStorage (`rz-*` keys), per browser and per device. Password results only when that is turned on. Served over http(s), a service worker caches the page for offline use.
+- Limits: passwords use the browser's cryptographic generator; a seeded table or lorem text does not, so neither is for secrets. Tables run to 100,000 rows, and above 2,000 rows Copy and Save wait until generation finishes. Spaces in a dice formula are ignored, so `2d6 3` reads as `2d63`. The interface is English, Spanish, French and German, and the Spanish, French and German text has no native-speaker review.
+- Checked 2026-11-28: `npm test` passes 116 of 116 in Node. `npm run smoke` passes 52 of 52 in headless Chromium, including an axe-core audit with no violations on any tab in either theme.
+- Not checked: a real screen reader. The hosted build in the real host; it is tested against a model of the host's limits.
+- Source: [nickburser122/randomizer](https://github.com/nickburser122/randomizer)
+
+### [Reaction Time](https://github.com/nickburser122/reaction-time-lite)
+
+Trainer for reaction speed and memory with ten tests: reaction, go/no-go, choice, Stroop, aim, timing, sequence, digits, grid and order.
+
+- Network: none. Every request goes to the app's own origin, and the fonts are local files.
+- Storage: scores in localStorage under `reaction-time.v1`, the last 200 runs per test, and the skin and theme choice. A service worker caches the app for offline use over HTTPS. Erase records on the index removes the scores after a second click, and Export downloads them as JSON.
+- Limits: English only. There is no sound test, because audio output latency differs too much between devices to compare. Runs under 80% accuracy are not recorded in Go / No-Go, Choice and Stroop. Records stay in the browser they were made in.
+- Checked 2026-11-30: the index and all ten test pages load in headless Chromium with no script error, and every request goes to the page's own origin.
+- Not checked: the scoring and timing accuracy of any test; the repository has no tests.
+- Source: [nickburser122/reaction-time-lite](https://github.com/nickburser122/reaction-time-lite)
+
 ### [Cadence](https://alt-plan-maker.vercel.app)
 
 Builds visit rotations for teams visiting facilities, in English and Arabic.
@@ -40,17 +62,6 @@ Typing trainer in English and Arabic, built into one `index.html`.
 - Checked 2026-11-28: `npm test` passes 192 of 192 in Node. `npm run check` reports the module boundaries intact, and `npm run build` succeeds.
 - Not checked: lessons with real typists; they are compared on simulated typists only.
 - Source: [nickburser122/typing-practice](https://github.com/nickburser122/typing-practice)
-
-### [randomizer](https://github.com/nickburser122/randomizer)
-
-Makes passwords, fake-data tables, random picks, dice rolls, tokens, color palettes and placeholder text.
-
-- Network: none. The page makes no network calls; fonts and the word list are in the file.
-- Storage: settings, saved pick lists and the last 40 results in localStorage (`rz-*` keys), per browser and per device. Password results only when that is turned on. Served over http(s), a service worker caches the page for offline use.
-- Limits: passwords use the browser's cryptographic generator; a seeded table or lorem text does not, so neither is for secrets. Tables run to 100,000 rows, and above 2,000 rows Copy and Save wait until generation finishes. Spaces in a dice formula are ignored, so `2d6 3` reads as `2d63`. The interface is English, Spanish, French and German, and the Spanish, French and German text has no native-speaker review.
-- Checked 2026-11-28: `npm test` passes 116 of 116 in Node. `npm run smoke` passes 52 of 52 in headless Chromium, including an axe-core audit with no violations on any tab in either theme.
-- Not checked: a real screen reader. The hosted build in the real host; it is tested against a model of the host's limits.
-- Source: [nickburser122/randomizer](https://github.com/nickburser122/randomizer)
 
 ---
 
