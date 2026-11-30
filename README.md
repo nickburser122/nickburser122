@@ -5,7 +5,7 @@
 </picture>
 </a>
 
-An Android launcher and three browser tools: visit planning, typing practice and random data. No file is uploaded.
+An Android launcher , browser tools and experimental apps. No file is uploaded.
 
 ### [Tacit](https://github.com/nickburser122/tacit)
 
