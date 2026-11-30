@@ -5,7 +5,7 @@
 </picture>
 </a>
 
-An Android launcher , browser tools and experimental apps. None sends the contents of a file to a server.
+An Android launcher, browser tools and experimental apps. None sends the contents of a file to a server.
 
 ### [Tacit](https://github.com/nickburser122/tacit)
 
