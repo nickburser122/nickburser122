@@ -30,14 +30,14 @@ Makes passwords, fake-data tables, random picks, dice rolls, tokens, color palet
 - Not checked: a real screen reader. The hosted build in the real host; it is tested against a model of the host's limits.
 - Source: [nickburser122/randomizer](https://github.com/nickburser122/randomizer)
 
-### [Reaction Time](https://github.com/nickburser122/reaction-time-lite)
+### [Reaction Time](https://reaction-time-lite.vercel.app)
 
-Trainer for reaction speed and memory with ten tests: reaction, go/no-go, choice, Stroop, aim, timing, sequence, digits, grid and order.
+Trainer for reaction speed, focus and memory with thirteen tests: reaction, go/no-go, choice, Stroop, flanker, aim, timing, track, sequence, digits, grid, order and n-back.
 
 - Network: none. Every request goes to the app's own origin, and the fonts are local files.
-- Storage: scores in localStorage under `reaction-time.v1`, the last 200 runs per test, and the skin and theme choice. A service worker caches the app for offline use over HTTPS. Erase records on the index removes the scores after a second click, and Export downloads them as JSON.
-- Limits: English only. There is no sound test, because audio output latency differs too much between devices to compare. Runs under 80% accuracy are not recorded in Go / No-Go, Choice and Stroop. Records stay in the browser they were made in.
-- Checked 2026-11-30: the index and all ten test pages load in headless Chromium with no script error, and every request goes to the page's own origin.
+- Storage: scores in localStorage under `reaction-time.v1`, the last 200 runs per test, plus the skin, theme and Noise choices. A service worker caches the app for offline use over HTTPS. Records stay in the browser they were made in. Export downloads them as JSON, Import merges a file, and Erase records removes them after a second click.
+- Limits: English only. There is no sound test, because audio output latency differs too much between devices to compare. Runs under 80% accuracy are not recorded in Go / No-Go, Choice, Stroop and Flanker. The optional Noise mode shows fast-changing content and ignores the reduced-motion setting.
+- Checked 2026-11-30: the index and all thirteen test pages load in headless Chromium with no script error, and every request goes to the page's own origin.
 - Not checked: the scoring and timing accuracy of any test; the repository has no tests.
 - Source: [nickburser122/reaction-time-lite](https://github.com/nickburser122/reaction-time-lite)
 

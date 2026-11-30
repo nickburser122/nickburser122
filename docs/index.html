@@ -91,16 +91,16 @@ footer p{margin:0 0 8px}
 
 <article class="tool">
 <div class="name">
-<h2><a href="https://github.com/nickburser122/reaction-time-lite">Reaction Time</a></h2>
-<span class="host">github.com/nickburser122/reaction-time-lite</span>
+<h2><a href="https://reaction-time-lite.vercel.app">Reaction Time</a></h2>
+<span class="host">reaction-time-lite.vercel.app</span>
 </div>
 <div class="facts">
-<p class="what">Trainer for reaction speed and memory with ten tests: reaction, go/no-go, choice, Stroop, aim, timing, sequence, digits, grid and order.</p>
+<p class="what">Trainer for reaction speed, focus and memory with thirteen tests: reaction, go/no-go, choice, Stroop, flanker, aim, timing, track, sequence, digits, grid, order and n-back.</p>
 <dl>
 <dt>Network</dt><dd>None. Every request goes to the app's own origin, and the fonts are local files.</dd>
-<dt>Storage</dt><dd>Scores in localStorage under <code>reaction-time.v1</code>, the last 200 runs per test, and the skin and theme choice. A service worker caches the app for offline use over HTTPS. Erase records on the index removes the scores after a second click, and Export downloads them as JSON.</dd>
-<dt>Limits</dt><dd>English only. There is no sound test, because audio output latency differs too much between devices to compare. Runs under 80% accuracy are not recorded in Go / No-Go, Choice and Stroop. Records stay in the browser they were made in.</dd>
-<dt>Checked</dt><dd><time datetime="2026-11-30">2026-11-30</time>. The index and all ten test pages load in headless Chromium with no script error, and every request goes to the page's own origin.</dd>
+<dt>Storage</dt><dd>Scores in localStorage under <code>reaction-time.v1</code>, the last 200 runs per test, plus the skin, theme and Noise choices. A service worker caches the app for offline use over HTTPS. Records stay in the browser they were made in. Export downloads them as JSON, Import merges a file, and Erase records removes them after a second click.</dd>
+<dt>Limits</dt><dd>English only. There is no sound test, because audio output latency differs too much between devices to compare. Runs under 80% accuracy are not recorded in Go / No-Go, Choice, Stroop and Flanker. The optional Noise mode shows fast-changing content and ignores the reduced-motion setting.</dd>
+<dt>Checked</dt><dd><time datetime="2026-11-30">2026-11-30</time>. The index and all thirteen test pages load in headless Chromium with no script error, and every request goes to the page's own origin.</dd>
 <dt class="gap">Not checked</dt><dd>The scoring and timing accuracy of any test; the repository has no tests.</dd>
 <dt>Source</dt><dd><a href="https://github.com/nickburser122/reaction-time-lite">nickburser122/reaction-time-lite</a></dd>
 </dl>
