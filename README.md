@@ -41,17 +41,6 @@ Trainer for reaction speed and memory with ten tests: reaction, go/no-go, choice
 - Not checked: the scoring and timing accuracy of any test; the repository has no tests.
 - Source: [nickburser122/reaction-time-lite](https://github.com/nickburser122/reaction-time-lite)
 
-### [Cadence](https://alt-plan-maker.vercel.app)
-
-Builds visit rotations for teams visiting facilities, in English and Arabic.
-
-- Network: fetches `data/complete_data.json` from its own origin, and fonts from fonts.googleapis.com and fonts.gstatic.com. A history file is fetched only when `data/app-config.json` names one.
-- Storage: everything in localStorage under `mauvine.v2.*`. Histories above 20,000 rows are trimmed.
-- Limits: the solver uses simulated annealing, so a plan is a good result and not a proven optimum. The 1.5x quarter-plan speed target is not met. Not installable; no service worker.
-- Checked 2026-11-28: `node tests/run.js all` passes 53 of 53. The 40 golden runs reproduce identically. The open-seat lower bound is tight on 79 of 83 instances that have one, and the solver never beats it across 120 random instances.
-- Not checked: optimality beyond open seats and rest conflicts. The HTML test pages and `tests/ui-check.py`.
-- Source: [nickburser122/alt-plan-maker](https://github.com/nickburser122/alt-plan-maker)
-
 ### [Tarq](https://typing-practice-wine-eta.vercel.app)
 
 Typing trainer in English and Arabic, built into one `index.html`.
@@ -62,6 +51,17 @@ Typing trainer in English and Arabic, built into one `index.html`.
 - Checked 2026-11-28: `npm test` passes 192 of 192 in Node. `npm run check` reports the module boundaries intact, and `npm run build` succeeds.
 - Not checked: lessons with real typists; they are compared on simulated typists only.
 - Source: [nickburser122/typing-practice](https://github.com/nickburser122/typing-practice)
+
+### [Cadence](https://alt-plan-maker.vercel.app)
+
+Builds visit rotations for teams visiting facilities, in English and Arabic.
+
+- Network: fetches `data/complete_data.json` from its own origin, and fonts from fonts.googleapis.com and fonts.gstatic.com. A history file is fetched only when `data/app-config.json` names one.
+- Storage: everything in localStorage under `mauvine.v2.*`. Histories above 20,000 rows are trimmed.
+- Limits: the solver uses simulated annealing, so a plan is a good result and not a proven optimum. The 1.5x quarter-plan speed target is not met. Not installable; no service worker.
+- Checked 2026-11-28: `node tests/run.js all` passes 53 of 53. The 40 golden runs reproduce identically. The open-seat lower bound is tight on 79 of 83 instances that have one, and the solver never beats it across 120 random instances.
+- Not checked: optimality beyond open seats and rest conflicts. The HTML test pages and `tests/ui-check.py`.
+- Source: [nickburser122/alt-plan-maker](https://github.com/nickburser122/alt-plan-maker)
 
 ---
 

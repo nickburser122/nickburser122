@@ -109,24 +109,6 @@ footer p{margin:0 0 8px}
 
 <article class="tool">
 <div class="name">
-<h2><a href="https://alt-plan-maker.vercel.app">Cadence</a></h2>
-<span class="host">alt-plan-maker.vercel.app</span>
-</div>
-<div class="facts">
-<p class="what">Builds visit rotations for teams visiting facilities, in English and Arabic.</p>
-<dl>
-<dt>Network</dt><dd>Fetches <code>data/complete_data.json</code> from its own origin, and fonts from fonts.googleapis.com and fonts.gstatic.com. A history file is fetched only when <code>data/app-config.json</code> names one.</dd>
-<dt>Storage</dt><dd>Everything in localStorage under <code>mauvine.v2.*</code>. Histories above 20,000 rows are trimmed.</dd>
-<dt>Limits</dt><dd>The solver uses simulated annealing, so a plan is a good result and not a proven optimum. The 1.5x quarter-plan speed target is not met. Not installable; no service worker.</dd>
-<dt>Checked</dt><dd><time datetime="2026-11-28">2026-11-28</time>. <code>node tests/run.js all</code> passes 53 of 53. The 40 golden runs reproduce identically. The open-seat lower bound is tight on 79 of 83 instances that have one, and the solver never beats it across 120 random instances.</dd>
-<dt class="gap">Not checked</dt><dd>Optimality beyond open seats and rest conflicts. The HTML test pages and <code>tests/ui-check.py</code>.</dd>
-<dt>Source</dt><dd><a href="https://github.com/nickburser122/alt-plan-maker">nickburser122/alt-plan-maker</a></dd>
-</dl>
-</div>
-</article>
-
-<article class="tool">
-<div class="name">
 <h2><a href="https://typing-practice-wine-eta.vercel.app">Tarq</a></h2>
 <span class="host">typing-practice-wine-eta.vercel.app</span>
 </div>
@@ -139,6 +121,24 @@ footer p{margin:0 0 8px}
 <dt>Checked</dt><dd><time datetime="2026-11-28">2026-11-28</time>. <code>npm test</code> passes 192 of 192 in Node. <code>npm run check</code> reports the module boundaries intact, and <code>npm run build</code> succeeds.</dd>
 <dt class="gap">Not checked</dt><dd>Lessons with real typists; they are compared on simulated typists only.</dd>
 <dt>Source</dt><dd><a href="https://github.com/nickburser122/typing-practice">nickburser122/typing-practice</a></dd>
+</dl>
+</div>
+</article>
+
+<article class="tool">
+<div class="name">
+<h2><a href="https://alt-plan-maker.vercel.app">Cadence</a></h2>
+<span class="host">alt-plan-maker.vercel.app</span>
+</div>
+<div class="facts">
+<p class="what">Builds visit rotations for teams visiting facilities, in English and Arabic.</p>
+<dl>
+<dt>Network</dt><dd>Fetches <code>data/complete_data.json</code> from its own origin, and fonts from fonts.googleapis.com and fonts.gstatic.com. A history file is fetched only when <code>data/app-config.json</code> names one.</dd>
+<dt>Storage</dt><dd>Everything in localStorage under <code>mauvine.v2.*</code>. Histories above 20,000 rows are trimmed.</dd>
+<dt>Limits</dt><dd>The solver uses simulated annealing, so a plan is a good result and not a proven optimum. The 1.5x quarter-plan speed target is not met. Not installable; no service worker.</dd>
+<dt>Checked</dt><dd><time datetime="2026-11-28">2026-11-28</time>. <code>node tests/run.js all</code> passes 53 of 53. The 40 golden runs reproduce identically. The open-seat lower bound is tight on 79 of 83 instances that have one, and the solver never beats it across 120 random instances.</dd>
+<dt class="gap">Not checked</dt><dd>Optimality beyond open seats and rest conflicts. The HTML test pages and <code>tests/ui-check.py</code>.</dd>
+<dt>Source</dt><dd><a href="https://github.com/nickburser122/alt-plan-maker">nickburser122/alt-plan-maker</a></dd>
 </dl>
 </div>
 </article>
