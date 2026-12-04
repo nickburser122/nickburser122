@@ -5,270 +5,339 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>nickburser122</title>
 <meta name="description" content="An Android launcher, browser tools and experimental apps. None sends the contents of a file to a server.">
+<meta property="og:title" content="nickburser122">
+<meta property="og:description" content="An Android launcher, browser tools and experimental apps. None sends the contents of a file to a server.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#EEF2EE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0C1310" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M5 9h22M5 16h22M5 23h22M11 5v22M21 5v22' fill='none' stroke='%230A7A55' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js')</script>
 <style>
-:root{--bg:#EEF2EE;--bar:#6F8278;--ink:#13221B;--acc:#0A7A55;--mut:#4F6157;--rule:rgba(19,34,27,.16);--band:200px;--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;color-scheme:light dark}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0C1310;--bar:#7A9084;--ink:#E4ECE6;--acc:#5BCB9D;--mut:#9FB0A6;--rule:rgba(228,236,230,.16)}}
-:root[data-theme="dark"]{--bg:#0C1310;--bar:#7A9084;--ink:#E4ECE6;--acc:#5BCB9D;--mut:#9FB0A6;--rule:rgba(228,236,230,.16)}
-*{box-sizing:border-box}
-html{background:var(--bg);-webkit-text-size-adjust:100%}
-body{margin:0;color:var(--ink);font:17px/1.6 var(--serif)}
+:root{--bg:#EEF2EE;--bar:#6F8278;--ink:#13221B;--acc:#0A7A55;--mut:#4F6157;--rule:rgba(19,34,27,.2);--hair:rgba(19,34,27,.1);--band:0px;--lab:8.4rem;--gut:28px;--ease:cubic-bezier(.2,.7,.2,1);--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0C1310;--bar:#7A9084;--ink:#E4ECE6;--acc:#5BCB9D;--mut:#9FB0A6;--rule:rgba(228,236,230,.2);--hair:rgba(228,236,230,.1)}}
+:root[data-theme="dark"]{--bg:#0C1310;--bar:#7A9084;--ink:#E4ECE6;--acc:#5BCB9D;--mut:#9FB0A6;--rule:rgba(228,236,230,.2);--hair:rgba(228,236,230,.1)}
+.js{--band:230px}
+*,*::before,*::after{box-sizing:border-box}
+html{background:var(--bg);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;color:var(--ink);font:17px/1.6 var(--serif);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:var(--ink);color:var(--bg)}
 
-/* The field: one band across the top of the page. */
-canvas{position:absolute;top:0;left:0;width:100%;height:var(--band);display:block;touch-action:pan-y}
-.sheet{max-width:1040px;margin:0 auto;padding:calc(var(--band) + 32px) 22px 72px}
+canvas{position:absolute;top:0;left:0;width:100%;height:var(--band);display:block;touch-action:pan-y;-webkit-mask-image:linear-gradient(#000 46%,transparent 97%);mask-image:linear-gradient(#000 46%,transparent 97%)}
+.sheet{position:relative;max-width:1180px;margin:0 auto;padding:max(56px,calc(var(--band) - 30px)) 22px 80px}
 
-h1{margin:0 0 12px;font:600 12px/1.6 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
-.lede{margin:0 0 48px;max-width:26em;font-size:clamp(24px,3vw,34px);line-height:1.25;text-wrap:balance}
-.tool{padding:30px 0 34px;border-top:1px solid var(--rule)}
-h2{margin:0;font-size:28px;line-height:1.2;font-weight:400}
-.host{display:block;margin:6px 0 14px;font:12px/1.5 var(--mono);color:var(--mut);overflow-wrap:anywhere}
-.what{margin:0;font-size:19px;line-height:1.5}
-dl{display:grid;grid-template-columns:7.5rem 1fr;gap:8px 18px;margin:18px 0 0;font-size:16px;line-height:1.55}
-dt{font:600 11px/2.25 var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--mut)}
-dt.gap{color:var(--acc)}
-dd{margin:0}
-code{font:.86em var(--mono)}
-a{color:inherit;text-decoration:underline;text-decoration-color:var(--acc);text-decoration-thickness:1px;text-underline-offset:4px}
+.top{margin-bottom:44px}
+h1{margin:0 0 16px;font:600 12px/1.6 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.lede{margin:0;max-width:19em;font-size:clamp(27px,4.3vw,54px);line-height:1.14;letter-spacing:-.012em;text-wrap:balance}
+
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--acc);text-decoration-thickness:1px;text-underline-offset:4px;transition:color .25s ease}
 a:hover{color:var(--acc)}
 a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:2px}
-footer{padding-top:28px;border-top:1px solid var(--rule);font-size:16px;color:var(--mut)}
-footer p{margin:0 0 8px}
+
+.rail{margin:0 0 36px}
+.rail ol{position:relative;display:flex;flex-wrap:wrap;gap:2px 20px;margin:0;padding:0;list-style:none;counter-reset:idx}
+.rail li{counter-increment:idx}
+.rail a{display:inline-flex;align-items:baseline;gap:8px;padding:4px 0;font:13px/1.5 var(--sans);color:var(--mut);text-decoration:none}
+.rail a::before{content:counter(idx,decimal-leading-zero);font:11px/1 var(--mono);opacity:.72}
+.rail a:hover,.rail a[aria-current]{color:var(--ink)}
+
+.col{min-width:0;counter-reset:tool}
+.tool{position:relative;padding:40px 0 52px;counter-increment:tool}
+.tool::before,.row::before,footer::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;transform-origin:0 50%;transition:transform 1.2s var(--ease),opacity 1.2s ease,background-color 1.2s ease;transition-delay:var(--w,0ms)}
+.tool::before,footer::before{background:var(--rule)}
+.row::before{background:var(--hair)}
+.row.gap::before{height:1.5px;border-radius:1px;background:var(--bar);opacity:.6;transform:rotate(-.3deg) scaleX(.88)}
+.js .tool:not(.in)::before,.js .row:not(.in)::before,.js footer:not(.in)::before{background:var(--bar);opacity:.42;transform:translate(var(--dx,0px),var(--dy,0px)) rotate(var(--dr,0deg)) scaleX(var(--m,1))}
+
+.head{display:grid;grid-template-columns:var(--lab) minmax(0,1fr) auto;column-gap:var(--gut);align-items:baseline}
+.head::before{content:counter(tool,decimal-leading-zero);font:12px/1 var(--mono);letter-spacing:.06em;color:var(--mut)}
+h2{margin:0;font-size:clamp(30px,3.5vw,44px);line-height:1.1;font-weight:400;letter-spacing:-.012em}
+h2 a{padding-bottom:.05em;text-decoration:none;background:linear-gradient(var(--acc),var(--acc)) 0 100%/0 1px no-repeat,linear-gradient(var(--bar),var(--bar)) 0 100%/100% 1px no-repeat;transition:background-size .7s var(--ease),color .25s ease}
+h2 a:hover{color:inherit;background-size:100% 1px,100% 1px}
+.host{font:12px/1.5 var(--mono);color:var(--mut);text-align:right;overflow-wrap:anywhere}
+.what{margin:18px 0 0 calc(var(--lab) + var(--gut));max-width:33em;font-size:20px;line-height:1.45;text-wrap:pretty}
+
+dl{margin:28px 0 0}
+.row{position:relative;display:grid;grid-template-columns:var(--lab) minmax(0,1fr);column-gap:var(--gut);align-items:baseline;padding:13px 0 15px}
+dt{font:600 11px/1.5 var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--mut)}
+.gap dt{color:var(--acc)}
+dd{margin:0;max-width:40em;font-size:16.5px;line-height:1.6;text-wrap:pretty}
+code{font:.86em var(--mono);overflow-wrap:anywhere}
+
+footer{position:relative;padding:30px 0 0 calc(var(--lab) + var(--gut));font-size:16px;color:var(--mut)}
+footer p{margin:0 0 8px;max-width:41em}
+
 @media (min-width:900px){
-:root{--band:clamp(240px,36vh,340px)}
+.js{--band:clamp(280px,42vh,400px)}
 .sheet{padding-left:48px;padding-right:48px}
-.tool{display:grid;grid-template-columns:230px 1fr;gap:0 48px}
-.host{margin-bottom:0}
+.top{margin-bottom:60px}
+.what{font-size:21px}
 }
-@media (max-width:520px){dl{display:block}dt{margin-top:10px}}
+@supports (height:1svh){
+@media (min-width:900px){.js{--band:clamp(280px,42svh,400px)}}
+}
+@media (min-width:1060px){
+.frame{display:grid;grid-template-columns:168px minmax(0,1fr);column-gap:72px;align-items:start}
+.rail{position:sticky;top:0;margin:0;padding-top:44px}
+.rail ol{display:block;border-left:1px solid var(--hair)}
+.rail ol::before{content:"";position:absolute;left:-1px;top:0;width:1px;height:var(--h,0px);background:var(--ink);opacity:var(--o,0);transform:translateY(var(--y,0px));transition:transform .55s var(--ease),height .55s var(--ease),opacity .4s ease}
+.rail a{display:flex;padding:5px 0 5px 16px}
+}
+@media (max-width:640px){
+.head{grid-template-columns:minmax(0,1fr);row-gap:8px}
+.host{text-align:left}
+.what{margin-left:0}
+.row{display:block}
+dt{margin-bottom:3px}
+footer{padding-left:0}
+}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
+@media print{
+canvas,.rail{display:none}
+.sheet{padding-top:0}
+.js .tool:not(.in)::before,.js .row:not(.in)::before,.js footer:not(.in)::before{background:var(--rule);opacity:1;transform:none}
+}
 </style>
 </head>
 <body>
 <canvas id="field" aria-hidden="true"></canvas>
 
 <main class="sheet">
-<header>
+<header class="top">
 <h1>nickburser122</h1>
 <p class="lede">An Android launcher, browser tools and experimental apps. None sends the contents of a file to a server.</p>
 </header>
 
-<article class="tool">
-<div class="name">
+<div class="frame">
+<nav class="rail" aria-label="Tools">
+<ol>
+<li><a href="#tacit">Tacit</a></li>
+<li><a href="#randomizer">randomizer</a></li>
+<li><a href="#reaction-time">Reaction Time</a></li>
+<li><a href="#tarq">Tarq</a></li>
+<li><a href="#waymark">Waymark</a></li>
+<li><a href="#cadence">Cadence</a></li>
+<li><a href="#daleel">Daleel</a></li>
+<li><a href="#ag-search">AG Search</a></li>
+<li><a href="#bayan">Bayan</a></li>
+<li><a href="#duckbench">Duckbench</a></li>
+</ol>
+</nav>
+
+<div class="col">
+<article class="tool" id="tacit">
+<header class="head">
 <h2><a href="https://github.com/nickburser122/tacit">Tacit</a></h2>
 <span class="host">github.com/nickburser122/tacit</span>
-</div>
-<div class="facts">
+</header>
 <p class="what">Android launcher: one field opens apps, contacts, files, settings screens and snippets, with Arabic-aware search.</p>
 <dl>
-<dt>Network</dt><dd>None. No INTERNET permission is declared, and <code>RepoRulesTest</code> fails the build if one appears. The web prefixes <code>ddg</code>, <code>g</code>, <code>w</code>, <code>yt</code> and <code>map</code> open the query in the browser.</dd>
-<dt>Permissions</dt><dd>Read contacts, call phone, all files access, read storage on Android 12L and below, hidden profiles, biometrics, set alarm and delete packages.</dd>
-<dt>Storage</dt><dd>Settings, pins and hidden items in SharedPreferences. Snippets in <code>files/snippets.csv</code>. Clipboard history in <code>files/clips.bin</code>, encrypted with a key in the Android Keystore. The folders granted with Choose folders.</dd>
-<dt>Limits</dt><dd>Full file search needs All files access, and <code>Android/data</code>, <code>Android/obb</code>, other apps' private storage and cloud-only files cannot be searched. It finds Settings screens, not individual toggles. It saves the clipboard each time it is opened, and copies made in between are missed. There is no internet: no currency rates, search suggestions or update checks.</dd>
-<dt>Checked</dt><dd><time datetime="2026-11-27">2026-11-27</time>. The Android CI run on the current commit passed. It runs unit tests, lint and device tests on Android 14, 15 and 16 emulators, and compares two release builds byte for byte.</dd>
-<dt class="gap">Not checked</dt><dd>A real phone. None of the 35 on-device checks in <code>docs/HANDOFF.md</code> is ticked. <code>SettingsApplyTest</code> failed once in each of three milestones and passed on re-run; the cause is not found.</dd>
-<dt>Source</dt><dd><a href="https://github.com/nickburser122/tacit">nickburser122/tacit</a></dd>
+<div class="row"><dt>Network</dt><dd>None. No INTERNET permission is declared, and <code>RepoRulesTest</code> fails the build if one appears. The web prefixes <code>ddg</code>, <code>g</code>, <code>w</code>, <code>yt</code> and <code>map</code> open the query in the browser.</dd></div>
+<div class="row"><dt>Permissions</dt><dd>Read contacts, call phone, all files access, read storage on Android 12L and below, hidden profiles, biometrics, set alarm and delete packages.</dd></div>
+<div class="row"><dt>Storage</dt><dd>Settings, pins and hidden items in SharedPreferences. Snippets in <code>files/snippets.csv</code>. Clipboard history in <code>files/clips.bin</code>, encrypted with a key in the Android Keystore. The folders granted with Choose folders.</dd></div>
+<div class="row"><dt>Limits</dt><dd>Full file search needs All files access, and <code>Android/data</code>, <code>Android/obb</code>, other apps' private storage and cloud-only files cannot be searched. It finds Settings screens, not individual toggles. It saves the clipboard each time it is opened, and copies made in between are missed. There is no internet: no currency rates, search suggestions or update checks.</dd></div>
+<div class="row"><dt>Checked</dt><dd><time datetime="2026-11-27">2026-11-27</time>. The Android CI run on the current commit passed. It runs unit tests, lint and device tests on Android 14, 15 and 16 emulators, and compares two release builds byte for byte.</dd></div>
+<div class="row gap"><dt>Not checked</dt><dd>A real phone. None of the 35 on-device checks in <code>docs/HANDOFF.md</code> is ticked. <code>SettingsApplyTest</code> failed once in each of three milestones and passed on re-run; the cause is not found.</dd></div>
+<div class="row"><dt>Source</dt><dd><a href="https://github.com/nickburser122/tacit">nickburser122/tacit</a></dd></div>
 </dl>
-</div>
 </article>
 
-<article class="tool">
-<div class="name">
+<article class="tool" id="randomizer">
+<header class="head">
 <h2><a href="https://github.com/nickburser122/randomizer">randomizer</a></h2>
 <span class="host">github.com/nickburser122/randomizer</span>
-</div>
-<div class="facts">
+</header>
 <p class="what">Makes passwords, fake-data tables, random picks, dice rolls, tokens, color palettes and placeholder text.</p>
 <dl>
-<dt>Network</dt><dd>None. The page makes no network calls; fonts and the word list are in the file.</dd>
-<dt>Storage</dt><dd>Settings, saved pick lists and the last 40 results in localStorage (<code>rz-*</code> keys), per browser and per device. Password results only when that is turned on. Served over http(s), a service worker caches the page for offline use.</dd>
-<dt>Limits</dt><dd>Passwords use the browser's cryptographic generator; a seeded table or lorem text does not, so neither is for secrets. Tables run to 100,000 rows, and above 2,000 rows Copy and Save wait until generation finishes. Spaces in a dice formula are ignored, so <code>2d6 3</code> reads as <code>2d63</code>. The interface is English, Spanish, French and German, and the Spanish, French and German text has no native-speaker review.</dd>
-<dt>Checked</dt><dd><time datetime="2026-11-28">2026-11-28</time>. <code>npm test</code> passes 116 of 116 in Node. <code>npm run smoke</code> passes 52 of 52 in headless Chromium, including an axe-core audit with no violations on any tab in either theme.</dd>
-<dt class="gap">Not checked</dt><dd>A real screen reader. The hosted build in the real host; it is tested against a model of the host's limits.</dd>
-<dt>Source</dt><dd><a href="https://github.com/nickburser122/randomizer">nickburser122/randomizer</a></dd>
+<div class="row"><dt>Network</dt><dd>None. The page makes no network calls; fonts and the word list are in the file.</dd></div>
+<div class="row"><dt>Storage</dt><dd>Settings, saved pick lists and the last 40 results in localStorage (<code>rz-*</code> keys), per browser and per device. Password results only when that is turned on. Served over http(s), a service worker caches the page for offline use.</dd></div>
+<div class="row"><dt>Limits</dt><dd>Passwords use the browser's cryptographic generator; a seeded table or lorem text does not, so neither is for secrets. Tables run to 100,000 rows, and above 2,000 rows Copy and Save wait until generation finishes. Spaces in a dice formula are ignored, so <code>2d6 3</code> reads as <code>2d63</code>. The interface is English, Spanish, French and German, and the Spanish, French and German text has no native-speaker review.</dd></div>
+<div class="row"><dt>Checked</dt><dd><time datetime="2026-11-28">2026-11-28</time>. <code>npm test</code> passes 116 of 116 in Node. <code>npm run smoke</code> passes 52 of 52 in headless Chromium, including an axe-core audit with no violations on any tab in either theme.</dd></div>
+<div class="row gap"><dt>Not checked</dt><dd>A real screen reader. The hosted build in the real host; it is tested against a model of the host's limits.</dd></div>
+<div class="row"><dt>Source</dt><dd><a href="https://github.com/nickburser122/randomizer">nickburser122/randomizer</a></dd></div>
 </dl>
-</div>
 </article>
 
-<article class="tool">
-<div class="name">
+<article class="tool" id="reaction-time">
+<header class="head">
 <h2><a href="https://reaction-time-lite.vercel.app">Reaction Time</a></h2>
 <span class="host">reaction-time-lite.vercel.app</span>
-</div>
-<div class="facts">
+</header>
 <p class="what">Trainer for reaction speed, focus and memory with thirteen tests: reaction, go/no-go, choice, Stroop, flanker, aim, timing, track, sequence, digits, grid, order and n-back.</p>
 <dl>
-<dt>Network</dt><dd>None. Every request goes to the app's own origin, and the fonts are local files.</dd>
-<dt>Storage</dt><dd>Scores in localStorage under <code>reaction-time.v1</code>, the last 200 runs per test, plus the skin, theme and Noise choices. A service worker caches the app for offline use over HTTPS. Records stay in the browser they were made in. Export downloads them as JSON, Import merges a file, and Erase records removes them after a second click.</dd>
-<dt>Limits</dt><dd>English only. There is no sound test, because audio output latency differs too much between devices to compare. Runs under 80% accuracy are not recorded in Go / No-Go, Choice, Stroop and Flanker. The optional Noise mode shows fast-changing content and ignores the reduced-motion setting.</dd>
-<dt>Checked</dt><dd><time datetime="2026-11-30">2026-11-30</time>. The index and all thirteen test pages load in headless Chromium with no script error, and every request goes to the page's own origin.</dd>
-<dt class="gap">Not checked</dt><dd>The scoring and timing accuracy of any test; the repository has no tests.</dd>
-<dt>Source</dt><dd><a href="https://github.com/nickburser122/reaction-time-lite">nickburser122/reaction-time-lite</a></dd>
+<div class="row"><dt>Network</dt><dd>None. Every request goes to the app's own origin, and the fonts are local files.</dd></div>
+<div class="row"><dt>Storage</dt><dd>Scores in localStorage under <code>reaction-time.v1</code>, the last 200 runs per test, plus the skin, theme and Noise choices. A service worker caches the app for offline use over HTTPS. Records stay in the browser they were made in. Export downloads them as JSON, Import merges a file, and Erase records removes them after a second click.</dd></div>
+<div class="row"><dt>Limits</dt><dd>English only. There is no sound test, because audio output latency differs too much between devices to compare. Runs under 80% accuracy are not recorded in Go / No-Go, Choice, Stroop and Flanker. The optional Noise mode shows fast-changing content and ignores the reduced-motion setting.</dd></div>
+<div class="row"><dt>Checked</dt><dd><time datetime="2026-11-30">2026-11-30</time>. The index and all thirteen test pages load in headless Chromium with no script error, and every request goes to the page's own origin.</dd></div>
+<div class="row gap"><dt>Not checked</dt><dd>The scoring and timing accuracy of any test; the repository has no tests.</dd></div>
+<div class="row"><dt>Source</dt><dd><a href="https://github.com/nickburser122/reaction-time-lite">nickburser122/reaction-time-lite</a></dd></div>
 </dl>
-</div>
 </article>
 
-<article class="tool">
-<div class="name">
+<article class="tool" id="tarq">
+<header class="head">
 <h2><a href="https://typing-practice-wine-eta.vercel.app">Tarq</a></h2>
 <span class="host">typing-practice-wine-eta.vercel.app</span>
-</div>
-<div class="facts">
+</header>
 <p class="what">Typing trainer in English and Arabic, built into one <code>index.html</code>.</p>
 <dl>
-<dt>Network</dt><dd>None. The Content Security Policy sets <code>connect-src 'none'</code>, and the build fails on <code>fetch</code>, <code>XMLHttpRequest</code>, <code>sendBeacon</code> and <code>WebSocket</code> in the source.</dd>
-<dt>Storage</dt><dd>Progress and settings in localStorage (<code>tarq:settings</code>, <code>tarq:data</code>, <code>tarq:custom</code>, <code>tarq:lease</code>, <code>tarq:backup</code>, <code>tarq:backup-v4</code>), per browser and per device.</dd>
-<dt>Limits</dt><dd>On a Mac, Arabic uses the Arabic 101 layout with the Physical keys input mode, and the hints for the number row and shifted symbols follow Arabic 101 because the app has no verified key table for them. Not installable; no service worker.</dd>
-<dt>Checked</dt><dd><time datetime="2026-11-28">2026-11-28</time>. <code>npm test</code> passes 192 of 192 in Node. <code>npm run check</code> reports the module boundaries intact, and <code>npm run build</code> succeeds.</dd>
-<dt class="gap">Not checked</dt><dd>Lessons with real typists; they are compared on simulated typists only.</dd>
-<dt>Source</dt><dd><a href="https://github.com/nickburser122/typing-practice">nickburser122/typing-practice</a></dd>
+<div class="row"><dt>Network</dt><dd>None. The Content Security Policy sets <code>connect-src 'none'</code>, and the build fails on <code>fetch</code>, <code>XMLHttpRequest</code>, <code>sendBeacon</code> and <code>WebSocket</code> in the source.</dd></div>
+<div class="row"><dt>Storage</dt><dd>Progress and settings in localStorage (<code>tarq:settings</code>, <code>tarq:data</code>, <code>tarq:custom</code>, <code>tarq:lease</code>, <code>tarq:backup</code>, <code>tarq:backup-v4</code>), per browser and per device.</dd></div>
+<div class="row"><dt>Limits</dt><dd>On a Mac, Arabic uses the Arabic 101 layout with the Physical keys input mode, and the hints for the number row and shifted symbols follow Arabic 101 because the app has no verified key table for them. Not installable; no service worker.</dd></div>
+<div class="row"><dt>Checked</dt><dd><time datetime="2026-11-28">2026-11-28</time>. <code>npm test</code> passes 192 of 192 in Node. <code>npm run check</code> reports the module boundaries intact, and <code>npm run build</code> succeeds.</dd></div>
+<div class="row gap"><dt>Not checked</dt><dd>Lessons with real typists; they are compared on simulated typists only.</dd></div>
+<div class="row"><dt>Source</dt><dd><a href="https://github.com/nickburser122/typing-practice">nickburser122/typing-practice</a></dd></div>
 </dl>
-</div>
 </article>
 
-<article class="tool">
-<div class="name">
+<article class="tool" id="waymark">
+<header class="head">
 <h2><a href="https://waymark-hazel.vercel.app">Waymark</a></h2>
 <span class="host">waymark-hazel.vercel.app</span>
-</div>
-<div class="facts">
+</header>
 <p class="what">A care-routing and clinic-flow tool. Every feature runs through one shared six-stage pipeline: demand, capacity, queue, gate or risk, score, decision.</p>
 <dl>
-<dt>Network</dt><dd>None. The code names no external host, and the fonts are files in the repository.</dd>
-<dt>Storage</dt><dd>View, modes, theme and parameters in localStorage (<code>waymark.v3</code>). The eleven data tables, quarantine copies of data that failed validation, and the decision ledger in IndexedDB. The ledger keeps at most 5,000 entries, newest first, and no patient names unless switched on.</dd>
-<dt>Limits</dt><dd>It must be served over HTTP, because modules and the batch worker do not load from <code>file://</code>. Uploads are limited to 5 MB per file, 10,000 patients, 1,000 facilities and 200 stations. Not installable; no service worker.</dd>
-<dt>Checked</dt><dd><time datetime="2026-11-30">2026-11-30</time>. <code>npm test</code> passes 137 of 137 in Node, and <code>tests.html</code> passes 137 of 137 in headless Chromium.</dd>
-<dt class="gap">Not checked</dt><dd>The Chromium suites <code>npm run regression</code>, <code>a11y</code> and <code>perf</code>.</dd>
-<dt>Source</dt><dd><a href="https://github.com/nickburser122/Waymark">nickburser122/Waymark</a></dd>
+<div class="row"><dt>Network</dt><dd>None. The code names no external host, and the fonts are files in the repository.</dd></div>
+<div class="row"><dt>Storage</dt><dd>View, modes, theme and parameters in localStorage (<code>waymark.v3</code>). The eleven data tables, quarantine copies of data that failed validation, and the decision ledger in IndexedDB. The ledger keeps at most 5,000 entries, newest first, and no patient names unless switched on.</dd></div>
+<div class="row"><dt>Limits</dt><dd>It must be served over HTTP, because modules and the batch worker do not load from <code>file://</code>. Uploads are limited to 5 MB per file, 10,000 patients, 1,000 facilities and 200 stations. Not installable; no service worker.</dd></div>
+<div class="row"><dt>Checked</dt><dd><time datetime="2026-11-30">2026-11-30</time>. <code>npm test</code> passes 137 of 137 in Node, and <code>tests.html</code> passes 137 of 137 in headless Chromium.</dd></div>
+<div class="row gap"><dt>Not checked</dt><dd>The Chromium suites <code>npm run regression</code>, <code>a11y</code> and <code>perf</code>.</dd></div>
+<div class="row"><dt>Source</dt><dd><a href="https://github.com/nickburser122/Waymark">nickburser122/Waymark</a></dd></div>
 </dl>
-</div>
 </article>
 
-<article class="tool">
-<div class="name">
+<article class="tool" id="cadence">
+<header class="head">
 <h2><a href="https://alt-plan-maker.vercel.app">Cadence</a></h2>
 <span class="host">alt-plan-maker.vercel.app</span>
-</div>
-<div class="facts">
+</header>
 <p class="what">Builds visit rotations for teams visiting facilities, in English and Arabic.</p>
 <dl>
-<dt>Network</dt><dd>Fetches <code>data/complete_data.json</code> from its own origin, and fonts from fonts.googleapis.com and fonts.gstatic.com. A history file is fetched only when <code>data/app-config.json</code> names one.</dd>
-<dt>Storage</dt><dd>Everything in localStorage under <code>mauvine.v2.*</code>. Histories above 20,000 rows are trimmed.</dd>
-<dt>Limits</dt><dd>The solver uses simulated annealing, so a plan is a good result and not a proven optimum. The 1.5x quarter-plan speed target is not met. Not installable; no service worker.</dd>
-<dt>Checked</dt><dd><time datetime="2026-11-28">2026-11-28</time>. <code>node tests/run.js all</code> passes 53 of 53. The 40 golden runs reproduce identically. The open-seat lower bound is tight on 79 of 83 instances that have one, and the solver never beats it across 120 random instances.</dd>
-<dt class="gap">Not checked</dt><dd>Optimality beyond open seats and rest conflicts. The HTML test pages and <code>tests/ui-check.py</code>.</dd>
-<dt>Source</dt><dd><a href="https://github.com/nickburser122/alt-plan-maker">nickburser122/alt-plan-maker</a></dd>
+<div class="row"><dt>Network</dt><dd>Fetches <code>data/complete_data.json</code> from its own origin, and fonts from fonts.googleapis.com and fonts.gstatic.com. A history file is fetched only when <code>data/app-config.json</code> names one.</dd></div>
+<div class="row"><dt>Storage</dt><dd>Everything in localStorage under <code>mauvine.v2.*</code>. Histories above 20,000 rows are trimmed.</dd></div>
+<div class="row"><dt>Limits</dt><dd>The solver uses simulated annealing, so a plan is a good result and not a proven optimum. The 1.5x quarter-plan speed target is not met. Not installable; no service worker.</dd></div>
+<div class="row"><dt>Checked</dt><dd><time datetime="2026-11-28">2026-11-28</time>. <code>node tests/run.js all</code> passes 53 of 53. The 40 golden runs reproduce identically. The open-seat lower bound is tight on 79 of 83 instances that have one, and the solver never beats it across 120 random instances.</dd></div>
+<div class="row gap"><dt>Not checked</dt><dd>Optimality beyond open seats and rest conflicts. The HTML test pages and <code>tests/ui-check.py</code>.</dd></div>
+<div class="row"><dt>Source</dt><dd><a href="https://github.com/nickburser122/alt-plan-maker">nickburser122/alt-plan-maker</a></dd></div>
 </dl>
-</div>
 </article>
 
-<article class="tool">
-<div class="name">
+<article class="tool" id="daleel">
+<header class="head">
 <h2><a href="https://460-prices.vercel.app">Daleel</a></h2>
 <span class="host">460-prices.vercel.app</span>
-</div>
-<div class="facts">
+</header>
 <p class="what">Searches 2,714 records from Egypt's Health Insurance Organization price lists (decrees 460/2024 and 996/2020), with a source and a confidence score on every amount.</p>
 <dl>
-<dt>Network</dt><dd>Loads Google Fonts. The price data are files served from its own origin.</dd>
-<dt>Storage</dt><dd>The estimate, tier and language in localStorage (<code>daleel.*</code>).</dd>
-<dt>Limits</dt><dd>Beneficiary co-payments outside radiology are not covered, because decrees 282/1975 and 769/2009 were not provided. Meal prices, dye unit prices and the issue date of decree 460 are not in the source. Not installable; no service worker.</dd>
-<dt>Checked</dt><dd><time datetime="2026-11-30">2026-11-30</time>. The page loads in headless Chromium with no script error, and a search returns results. The repository has no tests; its README lists data checks without a date.</dd>
-<dt>Source</dt><dd><a href="https://github.com/nickburser122/460-prices">nickburser122/460-prices</a></dd>
+<div class="row"><dt>Network</dt><dd>Loads Google Fonts. The price data are files served from its own origin.</dd></div>
+<div class="row"><dt>Storage</dt><dd>The estimate, tier and language in localStorage (<code>daleel.*</code>).</dd></div>
+<div class="row"><dt>Limits</dt><dd>Beneficiary co-payments outside radiology are not covered, because decrees 282/1975 and 769/2009 were not provided. Meal prices, dye unit prices and the issue date of decree 460 are not in the source. Not installable; no service worker.</dd></div>
+<div class="row"><dt>Checked</dt><dd><time datetime="2026-11-30">2026-11-30</time>. The page loads in headless Chromium with no script error, and a search returns results. The repository has no tests; its README lists data checks without a date.</dd></div>
+<div class="row"><dt>Source</dt><dd><a href="https://github.com/nickburser122/460-prices">nickburser122/460-prices</a></dd></div>
 </dl>
-</div>
 </article>
 
-<article class="tool">
-<div class="name">
+<article class="tool" id="ag-search">
+<header class="head">
 <h2><a href="https://ag-search.vercel.app">AG Search</a></h2>
 <span class="host">ag-search.vercel.app</span>
-</div>
-<div class="facts">
+</header>
 <p class="what">Typo-tolerant lookup over 1,121 formulary items: 977 free and 144 paid with a patient contribution.</p>
 <dl>
-<dt>Network</dt><dd>Loads Google Fonts. The formulary is a file served from its own origin.</dd>
-<dt>Storage</dt><dd>The theme, pins, recents and the parsed free list in localStorage (<code>ag.*</code>). A service worker caches the app for offline use after the first visit.</dd>
-<dt>Limits</dt><dd>The data is the formulary file bundled with the app, and prices cannot be edited inside it. Some paid items are priced as 50% of the supply price instead of an amount.</dd>
-<dt>Checked</dt><dd><time datetime="2026-11-30">2026-11-30</time>. The page loads in headless Chromium with no script error, and a search returns results. The repository has no tests.</dd>
-<dt>Source</dt><dd><a href="https://github.com/nickburser122/AG-search">nickburser122/AG-search</a></dd>
+<div class="row"><dt>Network</dt><dd>Loads Google Fonts. The formulary is a file served from its own origin.</dd></div>
+<div class="row"><dt>Storage</dt><dd>The theme, pins, recents and the parsed free list in localStorage (<code>ag.*</code>). A service worker caches the app for offline use after the first visit.</dd></div>
+<div class="row"><dt>Limits</dt><dd>The data is the formulary file bundled with the app, and prices cannot be edited inside it. Some paid items are priced as 50% of the supply price instead of an amount.</dd></div>
+<div class="row"><dt>Checked</dt><dd><time datetime="2026-11-30">2026-11-30</time>. The page loads in headless Chromium with no script error, and a search returns results. The repository has no tests.</dd></div>
+<div class="row"><dt>Source</dt><dd><a href="https://github.com/nickburser122/AG-search">nickburser122/AG-search</a></dd></div>
 </dl>
-</div>
 </article>
 
-<article class="tool">
-<div class="name">
+<article class="tool" id="bayan">
+<header class="head">
 <h2><a href="https://bayan-mauve.vercel.app">Bayan</a></h2>
 <span class="host">bayan-mauve.vercel.app</span>
-</div>
-<div class="facts">
+</header>
 <p class="what">Analyses health-insurance pharmacy cost reports from xlsx, xls and xlsm files, in Arabic.</p>
 <dl>
-<dt>Network</dt><dd>Loads Google Fonts. The app's own code makes no request, so files are read in the browser and not uploaded.</dd>
-<dt>Storage</dt><dd>Group-by and export preferences, saved views and the الموازنة tags in localStorage (<code>bayan.*</code>).</dd>
-<dt>Limits</dt><dd>The interface is Arabic and right-to-left only. A header mapping is not remembered per file layout, and filters are not kept in saved views. Not installable; no service worker.</dd>
-<dt>Checked</dt><dd><time datetime="2026-11-30">2026-11-30</time>. The page loads in headless Chromium with no script error. The repository has no tests.</dd>
-<dt>Source</dt><dd><a href="https://github.com/nickburser122/bayan">nickburser122/bayan</a></dd>
+<div class="row"><dt>Network</dt><dd>Loads Google Fonts. The app's own code makes no request, so files are read in the browser and not uploaded.</dd></div>
+<div class="row"><dt>Storage</dt><dd>Group-by and export preferences, saved views and the <span lang="ar">الموازنة</span> tags in localStorage (<code>bayan.*</code>).</dd></div>
+<div class="row"><dt>Limits</dt><dd>The interface is Arabic and right-to-left only. A header mapping is not remembered per file layout, and filters are not kept in saved views. Not installable; no service worker.</dd></div>
+<div class="row"><dt>Checked</dt><dd><time datetime="2026-11-30">2026-11-30</time>. The page loads in headless Chromium with no script error. The repository has no tests.</dd></div>
+<div class="row"><dt>Source</dt><dd><a href="https://github.com/nickburser122/bayan">nickburser122/bayan</a></dd></div>
 </dl>
-</div>
 </article>
 
-<article class="tool">
-<div class="name">
+<article class="tool" id="duckbench">
+<header class="head">
 <h2><a href="https://duckbench.vercel.app">Duckbench</a></h2>
 <span class="host">duckbench.vercel.app</span>
-</div>
-<div class="facts">
+</header>
 <p class="what">Cleans, reshapes, joins and exports CSV, Excel and Parquet files in two engines: Full (DuckDB-WASM, every transform) and Express (Arquero, common transforms, CSV and Excel only).</p>
 <dl>
-<dt>Network</dt><dd>Loads DuckDB-WASM and Arquero from cdn.jsdelivr.net. It calls registry.npmjs.org for the latest DuckDB version when asked, and extensions.duckdb.org when Full first needs an extension. The page's security policy blocks Custom SQL steps from reaching any other site.</dd>
-<dt>Storage</dt><dd>The session, pipelines and source files in IndexedDB. The theme and the Express engine choice in localStorage.</dd>
-<dt>Limits</dt><dd>Full downloads DuckDB-WASM at run time, so its first load needs a connection. There is no service worker, so the page does not work offline. Not installable.</dd>
-<dt>Checked</dt><dd>No run is recorded. <code>selftest.html</code> needs the CDN downloads, and a run for this page could not load DuckDB.</dd>
-<dt>Source</dt><dd><a href="https://github.com/nickburser122/duckbench">nickburser122/duckbench</a></dd>
+<div class="row"><dt>Network</dt><dd>Loads DuckDB-WASM and Arquero from cdn.jsdelivr.net. It calls registry.npmjs.org for the latest DuckDB version when asked, and extensions.duckdb.org when Full first needs an extension. The page's security policy blocks Custom SQL steps from reaching any other site.</dd></div>
+<div class="row"><dt>Storage</dt><dd>The session, pipelines and source files in IndexedDB. The theme and the Express engine choice in localStorage.</dd></div>
+<div class="row"><dt>Limits</dt><dd>Full downloads DuckDB-WASM at run time, so its first load needs a connection. There is no service worker, so the page does not work offline. Not installable.</dd></div>
+<div class="row"><dt>Checked</dt><dd>No run is recorded. <code>selftest.html</code> needs the CDN downloads, and a run for this page could not load DuckDB.</dd></div>
+<div class="row"><dt>Source</dt><dd><a href="https://github.com/nickburser122/duckbench">nickburser122/duckbench</a></dd></div>
 </dl>
-</div>
 </article>
 
 <footer>
 <p>The code is written with AI models. The Checked and Not checked lines state how far each tool was verified.</p>
 <p><a href="https://github.com/nickburser122?tab=repositories">All repositories</a> · Main account: <a href="https://github.com/datakid">datakid</a></p>
 </footer>
+</div>
+</div>
 </main>
 
 <script>
 (function(){
+var root=document.documentElement;
 var cv=document.getElementById('field'),cx=cv.getContext('2d');
-var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-var dm=matchMedia('(prefers-color-scheme: dark)');
-var IDLE=true; /* false: the strokes stay loose until a pointer or keyboard focus arrives */
-var W=0,H=0,edges=[],C={},R=120;
-var px=0,py=0,lx=0,ly=0,glow=0,active=false,running=false,seen=true,placed=false;
+var still=matchMedia('(prefers-reduced-motion: reduce)');
+var dark=matchMedia('(prefers-color-scheme: dark)');
+var W=0,H=0,R=130,edges=[],C={bar:'',ink:'',out:''};
+var px=0,py=0,lx=0,ly=0,held=false,running=false,seen=true,placed=false,born=0,last=0;
+
+function unit(v){return v<0?0:v>1?1:v}
+function ease(v){return v*v*(3-2*v)}
 function rnd(a,b){return a+Math.random()*(b-a)}
-function clamp(v){return v<0?0:v>1?1:v}
-function palette(){
-var s=getComputedStyle(document.documentElement);
-function g(n){return s.getPropertyValue(n).trim()}
-C={bar:g('--bar'),ink:g('--ink')};
+function hash(n){
+n=Math.imul(n^(n>>>15),2246822507);
+n=Math.imul(n^(n>>>13),3266489909);
+return((n^(n>>>16))>>>0)/4294967296;
 }
-/* Every stroke is one edge of a table cell, knocked off its place, turned and cut short. */
-function edge(x,y,L,rot){
-edges.push({x:x,y:y,L:L,rot:rot,dx:rnd(-12,12),dy:rnd(-12,12),dr:rnd(-0.6,0.6),m:rnd(0.55,0.9),t:0});
+function span(s,a,b){return a+hash(s)*(b-a)}
+function clear(c){
+var m=/^#([0-9a-f]{6})$/i.exec(c);
+if(!m)return 'rgba(0,0,0,0)';
+var n=parseInt(m[1],16);
+return 'rgba('+(n>>16)+','+(n>>8&255)+','+(n&255)+',0)';
+}
+function palette(){
+var s=getComputedStyle(root);
+C.bar=s.getPropertyValue('--bar').trim();
+C.ink=s.getPropertyValue('--ink').trim();
+C.out=clear(C.ink);
+}
+function edge(k,r,c,x,y,L,rot){
+var s=(k*100003+r*613+c*31+1)*8;
+edges.push({x:x,y:y,L:L,rot:rot,dx:span(s,-12,12),dy:span(s+1,-12,12),dr:span(s+2,-0.6,0.6),m:span(s+3,0.55,0.9),ph:span(s+4,0,6.283),sp:span(s+5,0.6,1.2),t:0});
 }
 function build(){
-var dpr=Math.min(window.devicePixelRatio||1,2);
-W=cv.clientWidth;H=cv.clientHeight;
-if(!W||!H)return;
+var dpr=Math.min(window.devicePixelRatio||1,2),w=cv.clientWidth,h=cv.clientHeight,r,c;
+if(!w||!h)return;
+W=w;H=h;
 cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);
 cx.setTransform(dpr,0,0,dpr,0,0);
-var small=W<480,gw=small?72:104,gh=small?30:36;
-var cols=Math.max(2,Math.floor((W-40)/gw)),rows=Math.max(2,Math.floor((H-40)/gh));
-var x0=(W-cols*gw)/2,y0=(H-rows*gh)/2,r,c;
-R=Math.max(90,Math.min(150,Math.min(W,H)*0.45));
+var small=W<560,gw=small?72:104,gh=small?30:36;
+var cols=Math.ceil(W/gw)+1,rows=Math.max(2,Math.ceil((H-gh/2)/gh));
+var x0=(W-cols*gw)/2,y0=gh/2;
+R=Math.max(100,Math.min(180,H*0.46));
 edges=[];
-for(r=0;r<=rows;r++)for(c=0;c<cols;c++)edge(x0+(c+0.5)*gw,y0+r*gh,gw,0);
-for(r=0;r<rows;r++)for(c=0;c<=cols;c++)edge(x0+c*gw,y0+(r+0.5)*gh,gh,Math.PI/2);
+for(r=0;r<=rows;r++)for(c=0;c<cols;c++)edge(0,r,c,x0+(c+0.5)*gw,y0+r*gh,gw,0);
+for(r=0;r<rows;r++)for(c=0;c<=cols;c++)edge(1,r,c,x0+c*gw,y0+(r+0.5)*gh,gh,Math.PI/2);
 placed=false;
-draw();
 kick();
 }
 function line(x,y,hx,hy){
@@ -277,93 +346,167 @@ cx.moveTo(x-hx,y-hy);
 cx.lineTo(x+hx,y+hy);
 cx.stroke();
 }
-function draw(){
+function draw(now){
+var rm=still.matches,i,b,e,u,v,x,y,a,h,hx,hy,g;
 cx.clearRect(0,0,W,H);
-if(glow>0.004){
-var g=cx.createRadialGradient(lx,ly,0,lx,ly,R*1.4);
+cx.save();
+cx.translate(lx,ly);
+cx.scale(1.5,1);
+g=cx.createRadialGradient(0,0,0,0,0,R*1.35);
 g.addColorStop(0,C.ink);
-g.addColorStop(1,'rgba(0,0,0,0)');
-cx.globalAlpha=0.06*glow;
+g.addColorStop(1,C.out);
+cx.globalAlpha=0.055*(rm?1:ease(unit((now-born)/1400)));
 cx.fillStyle=g;
-cx.fillRect(0,0,W,H);
-}
+cx.fillRect(-R*1.35,-R*1.35,R*2.7,R*2.7);
+cx.restore();
 cx.lineCap='round';
 cx.lineWidth=1.5;
-for(var i=0;i<edges.length;i++){
-var b=edges[i],e=b.t*b.t*(3-2*b.t),u=1-e;
-var x=b.x+b.dx*u,y=b.y+b.dy*u,a=b.rot+b.dr*u,h=b.L*(b.m+(1-b.m)*e)/2;
-var hx=Math.cos(a)*h,hy=Math.sin(a)*h;
-cx.globalAlpha=0.34+0.3*e;
+for(i=0;i<edges.length;i++){
+b=edges[i];
+v=rm?1:ease(unit((now-born-b.x/W*700)/900));
+if(v<=0)continue;
+e=ease(b.t);u=1-e;
+a=b.rot+b.dr*u+(rm?0:Math.sin(now*0.0006*b.sp+b.ph)*0.04*u);
+x=b.x+b.dx*u;y=b.y+b.dy*u;
+h=b.L*(b.m+(1-b.m)*e)/2*v;
+hx=Math.cos(a)*h;hy=Math.sin(a)*h;
+cx.globalAlpha=(0.34+0.3*e)*v;
 cx.strokeStyle=C.bar;
 line(x,y,hx,hy);
 if(e>0.02){
-cx.globalAlpha=0.6*e*e;
+cx.globalAlpha=0.6*e*e*v;
 cx.strokeStyle=C.ink;
 line(x,y,hx,hy);
 }
 }
 cx.globalAlpha=1;
 }
-/* Where order lands, in priority: the pointer, a fixed patch under reduced motion, a slow drift. */
 function frame(now){
 running=false;
 if(document.hidden||!seen||!W)return;
-var on=true,s=1,fx=0,fy=0;
-if(active){fx=px;fy=py}
-else if(rm){fx=W*0.62;fy=H*0.5}
-else if(IDLE){fx=W*(0.5+0.38*Math.sin(now*0.00017));fy=H*(0.5+0.2*Math.sin(now*0.00023+1.3));s=0.9}
-else{on=false}
-if(on){
-var q=(rm||!placed)?1:(active?0.35:0.03);
+if(!born)born=now;
+var rm=still.matches,dt=last?Math.min(64,now-last):16,fx,fy,q,k,i,b,dx,dy,tg;
+last=now;
+if(held){fx=px;fy=py}
+else if(rm){fx=W*0.62;fy=H*0.44}
+else{fx=W*(0.5+0.36*Math.sin(now*0.00016));fy=H*(0.44+0.14*Math.sin(now*0.00021+1.3))}
+q=rm||!placed?1:1-Math.exp(-dt/(held?110:700));
 lx+=(fx-lx)*q;ly+=(fy-ly)*q;placed=true;
-}
-var tgt=on?s:0,k=rm?1:0.14,moving=active||(on&&!rm);
-glow+=(tgt-glow)*(rm?1:0.12);
-if(Math.abs(tgt-glow)>0.004){moving=true}else{glow=tgt}
-for(var i=0;i<edges.length;i++){
-var b=edges[i],tg=0;
-if(on){
-var dx=b.x-lx,dy=b.y-ly;
-tg=clamp(1.2-Math.sqrt(dx*dx+dy*dy)/R)*s;
-}
+k=rm?1:1-Math.exp(-dt/170);
+for(i=0;i<edges.length;i++){
+b=edges[i];
+dx=(b.x-lx)/1.5;dy=b.y-ly;
+tg=unit(1.22-Math.sqrt(dx*dx+dy*dy)/R);
 b.t+=(tg-b.t)*k;
-if(Math.abs(tg-b.t)>0.004){moving=true}else{b.t=tg}
 }
-draw();
-if(moving){running=true;requestAnimationFrame(frame)}
+draw(now);
+if(!rm){running=true;requestAnimationFrame(frame)}
 }
 function kick(){
-if(!running){running=true;requestAnimationFrame(frame)}
+if(!running){running=true;last=0;requestAnimationFrame(frame)}
 }
-/* The pointer counts anywhere on the page while the band is in view. Below the band it is carried to the band's lower edge. */
 function point(e){
-if(!seen){off();return}
+if(!seen){drop();return}
 var r=cv.getBoundingClientRect();
-px=e.clientX-r.left;py=Math.min(e.clientY-r.top,r.height-R*0.45);
-active=true;
+px=e.clientX-r.left;
+py=Math.max(R*0.35,Math.min(e.clientY-r.top,r.height*0.62));
+held=true;
 kick();
 }
-function off(){
-if(active){active=false;kick()}
+function drop(){
+if(held){held=false;kick()}
 }
+function watch(mq,fn){
+if(mq.addEventListener)mq.addEventListener('change',fn);
+else if(mq.addListener)mq.addListener(fn);
+}
+
 addEventListener('pointermove',point);
 addEventListener('pointerdown',point);
-addEventListener('pointerup',function(e){if(e.pointerType!=='mouse')off()});
-addEventListener('pointercancel',off);
-addEventListener('blur',off);
-document.addEventListener('mouseleave',off);
+addEventListener('pointerup',function(e){if(e.pointerType!=='mouse')drop()});
+addEventListener('pointercancel',drop);
+addEventListener('blur',drop);
+document.addEventListener('mouseleave',drop);
 document.addEventListener('focusin',function(e){
 var t=e.target;
 if(!seen||!t.matches||!t.matches(':focus-visible'))return;
 var r=cv.getBoundingClientRect(),b=t.getBoundingClientRect();
-px=b.left+b.width/2-r.left;py=r.height-R*0.45;active=true;kick();
+px=b.left+b.width/2-r.left;py=r.height*0.62;held=true;kick();
 });
-document.addEventListener('focusout',off);
+document.addEventListener('focusout',drop);
 document.addEventListener('visibilitychange',kick);
+watch(dark,function(){palette();kick()});
+watch(still,kick);
+if('IntersectionObserver' in window){
 new IntersectionObserver(function(en){seen=en[en.length-1].isIntersecting;kick()}).observe(cv);
-dm.addEventListener('change',function(){palette();draw()});
-new ResizeObserver(function(){palette();build()}).observe(cv);
+}
 palette();
+if('ResizeObserver' in window){
+new ResizeObserver(function(){palette();build()}).observe(cv);
+}else{
+addEventListener('resize',build);
+build();
+}
+
+var tools=[].slice.call(document.querySelectorAll('.tool'));
+var rules=[].slice.call(document.querySelectorAll('.tool,.row,footer'));
+var links=[].slice.call(document.querySelectorAll('.rail a'));
+var list=document.querySelector('.rail ol');
+var cur=-1,due=false;
+
+function settle(items){
+items.forEach(function(el,i){
+el.style.setProperty('--w',Math.min(i,8)*50+'ms');
+el.classList.add('in');
+});
+}
+rules.forEach(function(el){
+var s=el.style;
+s.setProperty('--dx',rnd(-8,8).toFixed(1)+'px');
+s.setProperty('--dy',rnd(-7,7).toFixed(1)+'px');
+s.setProperty('--dr',rnd(-1.1,1.1).toFixed(2)+'deg');
+s.setProperty('--m',rnd(0.55,0.88).toFixed(2));
+});
+if(still.matches||!('IntersectionObserver' in window)){
+settle(rules);
+}else{
+var io=new IntersectionObserver(function(en){
+var hit=[];
+en.forEach(function(e){
+if(e.isIntersecting){hit.push(e.target);io.unobserve(e.target)}
+});
+settle(hit);
+},{rootMargin:'0px 0px -8% 0px'});
+rules.forEach(function(el){io.observe(el)});
+}
+
+function mark(){
+var a=links[cur];
+if(!a){list.style.setProperty('--o','0');return}
+list.style.setProperty('--y',a.offsetTop+'px');
+list.style.setProperty('--h',a.offsetHeight+'px');
+list.style.setProperty('--o','1');
+}
+function track(){
+due=false;
+var at=innerHeight*0.38,n=-1,i;
+for(i=0;i<tools.length;i++){
+if(tools[i].getBoundingClientRect().top<=at)n=i;else break;
+}
+if(n>=0&&innerHeight+scrollY>=root.scrollHeight-2)n=tools.length-1;
+if(n!==cur){
+if(links[cur])links[cur].removeAttribute('aria-current');
+cur=n;
+if(links[cur])links[cur].setAttribute('aria-current','location');
+}
+mark();
+}
+function ask(){
+if(!due){due=true;requestAnimationFrame(track)}
+}
+addEventListener('scroll',ask,{passive:true});
+addEventListener('resize',ask);
+track();
 })();
 </script>
 </body>
