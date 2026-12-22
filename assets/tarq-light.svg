@@ -1,0 +1,253 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="A keyboard with one key pressed.">
+<title>A keyboard with one key pressed.</title>
+<style>path{fill:none;stroke-linecap:round;transform:var(--p);stroke-dasharray:var(--l) 9999;stroke:var(--c);animation:k 15s cubic-bezier(.6,0,.2,1) infinite}.s{animation:s 18s ease-in-out infinite}.t02{--c:#B9C5BD;--e:#13221B}.t11{--c:#6F8278;--e:#6F8278}.t33{--c:#0A7A55;--e:#0A7A55}.t21{--c:#13221B;--e:#6F8278}@keyframes k{0%,62%,100%{transform:var(--p);stroke-dasharray:var(--l) 9999;stroke:var(--c)}74%,80%{transform:var(--q);stroke-dasharray:var(--m) 9999;stroke:var(--e)}}@keyframes s{0%,14%,100%{transform:var(--p);stroke-dasharray:var(--l) 9999;stroke:var(--c)}6%,8%{transform:var(--q);stroke-dasharray:var(--m) 9999;stroke:var(--e)}}@media (prefers-reduced-motion:reduce){path,.s{animation:none}}</style>
+<rect width="1280" height="400" rx="18" fill="#EEF2EE"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(29.7px,34.5px) rotate(87.8deg);--q:translate(16px,20px) rotate(90deg);--l:31.2;--m:36;animation-delay:-17.9s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(767.8px,0.9px) rotate(18.7deg);--q:translate(744px,20px) rotate(0deg);--l:76.1;--m:104;animation-delay:-12.4s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(747.6px,20.8px) rotate(122.5deg);--q:translate(744px,20px) rotate(90deg);--l:29.8;--m:36;animation-delay:-12.8s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(851.5px,5.4px) rotate(12.7deg);--q:translate(848px,20px) rotate(0deg);--l:89.8;--m:104;animation-delay:-11.7s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(854.8px,44.5px) rotate(70.4deg);--q:translate(848px,20px) rotate(90deg);--l:21;--m:36;animation-delay:-12s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(949.2px,17.9px) rotate(20.2deg);--q:translate(952px,20px) rotate(0deg);--l:91.4;--m:104;animation-delay:-10.9s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(957.8px,12.3px) rotate(115deg);--q:translate(952px,20px) rotate(90deg);--l:21;--m:36;animation-delay:-11.3s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(1074.8px,26px) rotate(-22.6deg);--q:translate(1056px,20px) rotate(0deg);--l:79.3;--m:104;animation-delay:-10.2s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(1044.2px,36.7px) rotate(60deg);--q:translate(1056px,20px) rotate(90deg);--l:24;--m:36;animation-delay:-10.6s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(1160.4px,4.5px) rotate(4deg);--q:translate(1160px,20px) rotate(0deg);--l:89.4;--m:104;animation-delay:-9.5s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(1181.5px,30.5px) rotate(117.4deg);--q:translate(1160px,20px) rotate(90deg);--l:26.4;--m:36;animation-delay:-9.8s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(1271.2px,37.1px) rotate(69.2deg);--q:translate(1264px,20px) rotate(90deg);--l:21.4;--m:36;animation-delay:-9.1s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(35.8px,82.8px) rotate(102.8deg);--q:translate(16px,56px) rotate(90deg);--l:18.6;--m:36;animation-delay:-17.9s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(763.6px,68px) rotate(-27.2deg);--q:translate(744px,56px) rotate(0deg);--l:88.9;--m:104;animation-delay:-12.4s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(759.3px,76.9px) rotate(123.9deg);--q:translate(744px,56px) rotate(90deg);--l:24.4;--m:36;animation-delay:-12.8s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(888.3px,54.5px) rotate(33.5deg);--q:translate(848px,56px) rotate(0deg);--l:65.2;--m:104;animation-delay:-11.7s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(855.7px,43px) rotate(61.4deg);--q:translate(848px,56px) rotate(90deg);--l:32.4;--m:36;animation-delay:-12s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(964px,30.9px) rotate(32.1deg);--q:translate(952px,56px) rotate(0deg);--l:87.8;--m:104;animation-delay:-10.9s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(962.4px,80px) rotate(63deg);--q:translate(952px,56px) rotate(90deg);--l:21.1;--m:36;animation-delay:-11.3s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(1078.9px,75.8px) rotate(-12deg);--q:translate(1056px,56px) rotate(0deg);--l:71.4;--m:104;animation-delay:-10.2s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(1066.5px,60.6px) rotate(59.2deg);--q:translate(1056px,56px) rotate(90deg);--l:24.1;--m:36;animation-delay:-10.6s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(1183.5px,12.7px) rotate(36.3deg);--q:translate(1160px,56px) rotate(0deg);--l:87.1;--m:104;animation-delay:-9.5s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(1168.3px,67.2px) rotate(57.7deg);--q:translate(1160px,56px) rotate(90deg);--l:30.9;--m:36;animation-delay:-9.8s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(1253.6px,59.6px) rotate(104.2deg);--q:translate(1264px,56px) rotate(90deg);--l:18.2;--m:36;animation-delay:-9.1s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(25.2px,97.1px) rotate(87.7deg);--q:translate(16px,92px) rotate(90deg);--l:18.9;--m:36;animation-delay:-17.9s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(742px,75.7px) rotate(31.7deg);--q:translate(744px,92px) rotate(0deg);--l:93.3;--m:104;animation-delay:-12.4s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(728.6px,88.6px) rotate(105.4deg);--q:translate(744px,92px) rotate(90deg);--l:23.4;--m:36;animation-delay:-12.8s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(867.4px,80.8px) rotate(31.1deg);--q:translate(848px,92px) rotate(0deg);--l:76.7;--m:104;animation-delay:-11.7s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(837.1px,98.2px) rotate(81.2deg);--q:translate(848px,92px) rotate(90deg);--l:20.3;--m:36;animation-delay:-12s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(979.3px,65.6px) rotate(33deg);--q:translate(952px,92px) rotate(0deg);--l:85.5;--m:104;animation-delay:-10.9s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(941.8px,91.9px) rotate(92.8deg);--q:translate(952px,92px) rotate(90deg);--l:28.1;--m:36;animation-delay:-11.3s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(1080.1px,114.2px) rotate(-31deg);--q:translate(1056px,92px) rotate(0deg);--l:79.9;--m:104;animation-delay:-10.2s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(1042.9px,105.1px) rotate(101.7deg);--q:translate(1056px,92px) rotate(90deg);--l:27.4;--m:36;animation-delay:-10.6s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(1157.6px,89.1px) rotate(-1.6deg);--q:translate(1160px,92px) rotate(0deg);--l:90.2;--m:104;animation-delay:-9.5s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(1148.8px,94.4px) rotate(107.7deg);--q:translate(1160px,92px) rotate(90deg);--l:27.1;--m:36;animation-delay:-9.8s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(1256.5px,90.9px) rotate(109.6deg);--q:translate(1264px,92px) rotate(90deg);--l:26.9;--m:36;animation-delay:-9.1s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(16.6px,116.6px) rotate(90.9deg);--q:translate(16px,128px) rotate(90deg);--l:22.5;--m:36;animation-delay:-17.9s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(750.2px,160.3px) rotate(-35.1deg);--q:translate(744px,128px) rotate(0deg);--l:72;--m:104;animation-delay:-12.4s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(725.3px,145.8px) rotate(84.9deg);--q:translate(744px,128px) rotate(90deg);--l:26.3;--m:36;animation-delay:-12.8s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(843.4px,136.8px) rotate(-21.3deg);--q:translate(848px,128px) rotate(0deg);--l:87.4;--m:104;animation-delay:-11.7s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(849.2px,127.3px) rotate(122.1deg);--q:translate(848px,128px) rotate(90deg);--l:29.6;--m:36;animation-delay:-12s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(986.5px,109.1px) rotate(25deg);--q:translate(952px,128px) rotate(0deg);--l:60.5;--m:104;animation-delay:-10.9s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(964.5px,122.2px) rotate(106.5deg);--q:translate(952px,128px) rotate(90deg);--l:27.1;--m:36;animation-delay:-11.3s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(1091.9px,150.8px) rotate(-32.6deg);--q:translate(1056px,128px) rotate(0deg);--l:60.7;--m:104;animation-delay:-10.2s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(1067.5px,149.4px) rotate(121.7deg);--q:translate(1056px,128px) rotate(90deg);--l:32.1;--m:36;animation-delay:-10.6s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(1167.9px,122.8px) rotate(20.6deg);--q:translate(1160px,128px) rotate(0deg);--l:60.7;--m:104;animation-delay:-9.5s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(1164.5px,118px) rotate(53.2deg);--q:translate(1160px,128px) rotate(90deg);--l:25.2;--m:36;animation-delay:-9.8s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(1281.8px,134.4px) rotate(104.9deg);--q:translate(1264px,128px) rotate(90deg);--l:26.4;--m:36;animation-delay:-9.1s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(13.8px,153.5px) rotate(57deg);--q:translate(16px,164px) rotate(90deg);--l:32;--m:36;animation-delay:-17.9s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(754.2px,164.9px) rotate(22.5deg);--q:translate(744px,164px) rotate(0deg);--l:84.6;--m:104;animation-delay:-12.4s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(740.2px,176.2px) rotate(116.3deg);--q:translate(744px,164px) rotate(90deg);--l:19.2;--m:36;animation-delay:-12.8s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(863.5px,134.3px) rotate(22deg);--q:translate(848px,164px) rotate(0deg);--l:64.8;--m:104;animation-delay:-11.7s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(856.8px,158.6px) rotate(62.5deg);--q:translate(848px,164px) rotate(90deg);--l:21.2;--m:36;animation-delay:-12s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(961.3px,144.2px) rotate(9.2deg);--q:translate(952px,164px) rotate(0deg);--l:73.7;--m:104;animation-delay:-10.9s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(961.5px,186.9px) rotate(76.5deg);--q:translate(952px,164px) rotate(90deg);--l:20.1;--m:36;animation-delay:-11.3s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(1091.4px,173.3px) rotate(-22.9deg);--q:translate(1056px,164px) rotate(0deg);--l:52.4;--m:104;animation-delay:-10.2s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(1047.2px,171px) rotate(97.5deg);--q:translate(1056px,164px) rotate(90deg);--l:28.2;--m:36;animation-delay:-10.6s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(1167.5px,159.9px) rotate(-6.8deg);--q:translate(1160px,164px) rotate(0deg);--l:75.1;--m:104;animation-delay:-9.5s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(1183.1px,183.1px) rotate(120.6deg);--q:translate(1160px,164px) rotate(90deg);--l:24.7;--m:36;animation-delay:-9.8s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(1287.7px,180.3px) rotate(117.2deg);--q:translate(1264px,164px) rotate(90deg);--l:24.3;--m:36;animation-delay:-9.1s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(2.7px,208.1px) rotate(65deg);--q:translate(16px,200px) rotate(90deg);--l:23;--m:36;animation-delay:-17.9s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(750.6px,217.4px) rotate(-29.7deg);--q:translate(744px,200px) rotate(0deg);--l:83.2;--m:104;animation-delay:-12.4s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(735.7px,205.4px) rotate(56.8deg);--q:translate(744px,200px) rotate(90deg);--l:29;--m:36;animation-delay:-12.8s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(865.4px,199.2px) rotate(25.8deg);--q:translate(848px,200px) rotate(0deg);--l:72.2;--m:104;animation-delay:-11.7s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(840.8px,216.1px) rotate(63.5deg);--q:translate(848px,200px) rotate(90deg);--l:25.2;--m:36;animation-delay:-12s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(972.9px,214.1px) rotate(-21.4deg);--q:translate(952px,200px) rotate(0deg);--l:58.3;--m:104;animation-delay:-10.9s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(938.6px,203.7px) rotate(99.1deg);--q:translate(952px,200px) rotate(90deg);--l:27.1;--m:36;animation-delay:-11.3s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(1076.5px,217.2px) rotate(-30.5deg);--q:translate(1056px,200px) rotate(0deg);--l:67.6;--m:104;animation-delay:-10.2s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(1072.1px,192.7px) rotate(88.1deg);--q:translate(1056px,200px) rotate(90deg);--l:30.2;--m:36;animation-delay:-10.6s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(1170.4px,192.8px) rotate(26.5deg);--q:translate(1160px,200px) rotate(0deg);--l:72;--m:104;animation-delay:-9.5s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(1157.7px,205.2px) rotate(106.9deg);--q:translate(1160px,200px) rotate(90deg);--l:19.9;--m:36;animation-delay:-9.8s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(1255.5px,222.6px) rotate(101.6deg);--q:translate(1264px,200px) rotate(90deg);--l:21.9;--m:36;animation-delay:-9.1s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(27.4px,225.6px) rotate(91.4deg);--q:translate(16px,236px) rotate(90deg);--l:26.8;--m:36;animation-delay:-17.9s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(750.5px,243.2px) rotate(-24.3deg);--q:translate(744px,236px) rotate(0deg);--l:89.1;--m:104;animation-delay:-12.4s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(726.1px,229.6px) rotate(65.9deg);--q:translate(744px,236px) rotate(90deg);--l:25.9;--m:36;animation-delay:-12.8s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(868px,232.3px) rotate(-1.4deg);--q:translate(848px,236px) rotate(0deg);--l:52.5;--m:104;animation-delay:-11.7s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(845.5px,233.5px) rotate(125.5deg);--q:translate(848px,236px) rotate(90deg);--l:25.8;--m:36;animation-delay:-12s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(981px,244.8px) rotate(-27.5deg);--q:translate(952px,236px) rotate(0deg);--l:86.4;--m:104;animation-delay:-10.9s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(967.9px,241px) rotate(99.6deg);--q:translate(952px,236px) rotate(90deg);--l:23.8;--m:36;animation-delay:-11.3s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(1075.5px,230.3px) rotate(-4.9deg);--q:translate(1056px,236px) rotate(0deg);--l:55.4;--m:104;animation-delay:-10.2s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(1076.4px,237.7px) rotate(108deg);--q:translate(1056px,236px) rotate(90deg);--l:26.7;--m:36;animation-delay:-10.6s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(1164.9px,246.3px) rotate(-6.4deg);--q:translate(1160px,236px) rotate(0deg);--l:63.3;--m:104;animation-delay:-9.5s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(1137.8px,230.5px) rotate(60.8deg);--q:translate(1160px,236px) rotate(90deg);--l:19.6;--m:36;animation-delay:-9.8s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(1265.5px,229.8px) rotate(72.2deg);--q:translate(1264px,236px) rotate(90deg);--l:30;--m:36;animation-delay:-9.1s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(-4.3px,290px) rotate(55.3deg);--q:translate(16px,272px) rotate(90deg);--l:30;--m:36;animation-delay:-17.9s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(757px,282.6px) rotate(-5.6deg);--q:translate(744px,272px) rotate(0deg);--l:89.2;--m:104;animation-delay:-12.4s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(738.8px,284.6px) rotate(118.8deg);--q:translate(744px,272px) rotate(90deg);--l:20.2;--m:36;animation-delay:-12.8s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(861.9px,299.1px) rotate(-29.4deg);--q:translate(848px,272px) rotate(0deg);--l:78.7;--m:104;animation-delay:-11.7s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(837.5px,279px) rotate(67.4deg);--q:translate(848px,272px) rotate(90deg);--l:18.1;--m:36;animation-delay:-12s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(995.4px,302.4px) rotate(-28.6deg);--q:translate(952px,272px) rotate(0deg);--l:60.7;--m:104;animation-delay:-10.9s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(961.4px,288.2px) rotate(99deg);--q:translate(952px,272px) rotate(90deg);--l:30.5;--m:36;animation-delay:-11.3s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(1059.2px,303px) rotate(-33.3deg);--q:translate(1056px,272px) rotate(0deg);--l:83.7;--m:104;animation-delay:-10.2s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(1043.3px,267px) rotate(83.1deg);--q:translate(1056px,272px) rotate(90deg);--l:25.8;--m:36;animation-delay:-10.6s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(1159.1px,239.5px) rotate(22.4deg);--q:translate(1160px,272px) rotate(0deg);--l:89.4;--m:104;animation-delay:-9.5s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(1173.1px,268.1px) rotate(122.9deg);--q:translate(1160px,272px) rotate(90deg);--l:28.6;--m:36;animation-delay:-9.8s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(1261.6px,289.7px) rotate(80.7deg);--q:translate(1264px,272px) rotate(90deg);--l:21.3;--m:36;animation-delay:-9.1s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(23.5px,311.5px) rotate(86deg);--q:translate(16px,308px) rotate(90deg);--l:28.1;--m:36;animation-delay:-17.9s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(743.5px,300.3px) rotate(9.7deg);--q:translate(744px,308px) rotate(0deg);--l:85.9;--m:104;animation-delay:-12.4s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(726.1px,297.5px) rotate(89deg);--q:translate(744px,308px) rotate(90deg);--l:21.3;--m:36;animation-delay:-12.8s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(858.6px,304px) rotate(-19.2deg);--q:translate(848px,308px) rotate(0deg);--l:78.5;--m:104;animation-delay:-11.7s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(821.8px,309.3px) rotate(60.4deg);--q:translate(848px,308px) rotate(90deg);--l:31.1;--m:36;animation-delay:-12s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(978.3px,282.5px) rotate(26.7deg);--q:translate(952px,308px) rotate(0deg);--l:84.5;--m:104;animation-delay:-10.9s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(962.5px,321px) rotate(84.6deg);--q:translate(952px,308px) rotate(90deg);--l:28.1;--m:36;animation-delay:-11.3s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(1084.1px,321.3px) rotate(-3deg);--q:translate(1056px,308px) rotate(0deg);--l:74.6;--m:104;animation-delay:-10.2s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(1071.4px,318.7px) rotate(90.7deg);--q:translate(1056px,308px) rotate(90deg);--l:19.2;--m:36;animation-delay:-10.6s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(1169.9px,296.7px) rotate(30deg);--q:translate(1160px,308px) rotate(0deg);--l:75.8;--m:104;animation-delay:-9.5s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(1175.3px,320.8px) rotate(103.3deg);--q:translate(1160px,308px) rotate(90deg);--l:28.1;--m:36;animation-delay:-9.8s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(1274.4px,314.8px) rotate(75.7deg);--q:translate(1264px,308px) rotate(90deg);--l:22.1;--m:36;animation-delay:-9.1s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(11.5px,343.4px) rotate(104.9deg);--q:translate(16px,344px) rotate(90deg);--l:28.5;--m:36;animation-delay:-17.9s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(746.4px,347.9px) rotate(21.3deg);--q:translate(744px,344px) rotate(0deg);--l:71.4;--m:104;animation-delay:-12.4s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(728.9px,360.1px) rotate(58.6deg);--q:translate(744px,344px) rotate(90deg);--l:19.7;--m:36;animation-delay:-12.8s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(865.5px,337.8px) rotate(-7.9deg);--q:translate(848px,344px) rotate(0deg);--l:93.4;--m:104;animation-delay:-11.7s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(831.3px,347.4px) rotate(86.6deg);--q:translate(848px,344px) rotate(90deg);--l:30.7;--m:36;animation-delay:-12s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(968.9px,366.6px) rotate(-25.4deg);--q:translate(952px,344px) rotate(0deg);--l:82.1;--m:104;animation-delay:-10.9s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(936.6px,360.1px) rotate(58.4deg);--q:translate(952px,344px) rotate(90deg);--l:23;--m:36;animation-delay:-11.3s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(1043.8px,357.6px) rotate(3.1deg);--q:translate(1056px,344px) rotate(0deg);--l:91.3;--m:104;animation-delay:-10.2s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(1042.7px,339.1px) rotate(87deg);--q:translate(1056px,344px) rotate(90deg);--l:22.9;--m:36;animation-delay:-10.6s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(1193px,339.1px) rotate(24.6deg);--q:translate(1160px,344px) rotate(0deg);--l:52.6;--m:104;animation-delay:-9.5s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(1177.4px,366.1px) rotate(120.2deg);--q:translate(1160px,344px) rotate(90deg);--l:18.7;--m:36;animation-delay:-9.8s"/>
+<path class="t02 s" d="M0 0h36" stroke-width="2.1" style="--p:translate(1269px,358px) rotate(112.8deg);--q:translate(1264px,344px) rotate(90deg);--l:27.5;--m:36;animation-delay:-9.1s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(759px,382.9px) rotate(3.4deg);--q:translate(744px,380px) rotate(0deg);--l:58.1;--m:104;animation-delay:-12.4s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(855.4px,392.3px) rotate(-26.7deg);--q:translate(848px,380px) rotate(0deg);--l:92.8;--m:104;animation-delay:-11.7s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(976.3px,384px) rotate(10.5deg);--q:translate(952px,380px) rotate(0deg);--l:70.2;--m:104;animation-delay:-10.9s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(1063.2px,362.3px) rotate(36.2deg);--q:translate(1056px,380px) rotate(0deg);--l:77.9;--m:104;animation-delay:-10.2s"/>
+<path class="t02 s" d="M0 0h104" stroke-width="2.1" style="--p:translate(1177.1px,376.7px) rotate(30.1deg);--q:translate(1160px,380px) rotate(0deg);--l:68.8;--m:104;animation-delay:-9.5s"/>
+<path class="t11" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(104.2px,55.2px) rotate(0deg);--q:translate(100.6px,36.4px) rotate(41.9deg);--l:45.9;--m:25.4;animation-delay:0.2s"/>
+<path class="t11" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(150.1px,55.2px) rotate(90deg);--q:translate(165px,82.6px) rotate(105deg);--l:57.1;--m:37.2;animation-delay:0.2s"/>
+<path class="t11" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(150.1px,112.3px) rotate(180deg);--q:translate(143.2px,137.2px) rotate(217.3deg);--l:45.9;--m:24.9;animation-delay:0.2s"/>
+<path class="t11" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(104.2px,112.3px) rotate(-90deg);--q:translate(134.7px,119.3px) rotate(-115.6deg);--l:57.1;--m:48.9;animation-delay:0.1s"/>
+<path class="t11" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(160.3px,55.2px) rotate(0deg);--q:translate(189px,49.9px) rotate(-32.1deg);--l:45.9;--m:24.8;animation-delay:0.2s"/>
+<path class="t11" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(206.2px,55.2px) rotate(90deg);--q:translate(196.4px,69.9px) rotate(81.3deg);--l:57.1;--m:28.9;animation-delay:0.3s"/>
+<path class="t11" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(206.2px,112.3px) rotate(180deg);--q:translate(174.9px,94px) rotate(161.8deg);--l:45.9;--m:25.3;animation-delay:0.2s"/>
+<path class="t11" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(160.3px,112.3px) rotate(-90deg);--q:translate(184.2px,119.8px) rotate(-128.6deg);--l:57.1;--m:46.4;animation-delay:0.2s"/>
+<path class="t11" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(216.4px,55.2px) rotate(0deg);--q:translate(245.6px,59.6px) rotate(-4.6deg);--l:45.9;--m:34.3;animation-delay:0.3s"/>
+<path class="t11" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(262.3px,55.2px) rotate(90deg);--q:translate(250.1px,54.2px) rotate(64.5deg);--l:57.1;--m:39.4;animation-delay:0.3s"/>
+<path class="t11" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(262.3px,112.3px) rotate(180deg);--q:translate(263.7px,115.8px) rotate(195.8deg);--l:45.9;--m:26.7;animation-delay:0.3s"/>
+<path class="t11" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(216.4px,112.3px) rotate(-90deg);--q:translate(185.4px,92.6px) rotate(-51.6deg);--l:57.1;--m:37.5;animation-delay:0.3s"/>
+<path class="t11" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(272.5px,55.2px) rotate(0deg);--q:translate(268.6px,64.2px) rotate(45.8deg);--l:45.9;--m:33.4;animation-delay:0.4s"/>
+<path class="t11" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(318.4px,55.2px) rotate(90deg);--q:translate(342.7px,81.6px) rotate(121.2deg);--l:57.1;--m:37;animation-delay:0.4s"/>
+<path class="t11" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(318.4px,112.3px) rotate(180deg);--q:translate(330.9px,101.3px) rotate(186.4deg);--l:45.9;--m:29.6;animation-delay:0.4s"/>
+<path class="t11" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(272.5px,112.3px) rotate(-90deg);--q:translate(262.8px,75px) rotate(-134.4deg);--l:57.1;--m:47;animation-delay:0.3s"/>
+<path class="t33" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(328.6px,55.2px) rotate(0deg);--q:translate(319.8px,34.6px) rotate(24deg);--l:45.9;--m:29.7;animation-delay:0.4s"/>
+<path class="t33" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(374.5px,55.2px) rotate(90deg);--q:translate(374px,52.1px) rotate(81.9deg);--l:57.1;--m:48.9;animation-delay:0.5s"/>
+<path class="t33" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(374.5px,112.3px) rotate(180deg);--q:translate(335.6px,142.8px) rotate(224.3deg);--l:45.9;--m:28.9;animation-delay:0.4s"/>
+<path class="t33" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(328.6px,112.3px) rotate(-90deg);--q:translate(337.3px,108.9px) rotate(-67.4deg);--l:57.1;--m:33.1;animation-delay:0.4s"/>
+<path class="t33" d="M0 0h44.9" stroke-width="2.7" style="--p:translate(336.2px,61.3px) rotate(90deg);--q:translate(325.5px,74.2px) rotate(105.9deg);--l:44.9;--m:30.9;animation-delay:0.4s"/>
+<path class="t33" d="M0 0h44.9" stroke-width="2.7" style="--p:translate(343.9px,61.3px) rotate(90deg);--q:translate(329.7px,85.3px) rotate(63.8deg);--l:44.9;--m:23.8;animation-delay:0.4s"/>
+<path class="t33" d="M0 0h44.9" stroke-width="2.7" style="--p:translate(351.5px,61.3px) rotate(90deg);--q:translate(347.6px,64px) rotate(89deg);--l:44.9;--m:35.6;animation-delay:0.4s"/>
+<path class="t33" d="M0 0h44.9" stroke-width="2.7" style="--p:translate(359.2px,61.3px) rotate(90deg);--q:translate(331.5px,78.4px) rotate(65.4deg);--l:44.9;--m:32.1;animation-delay:0.4s"/>
+<path class="t33" d="M0 0h44.9" stroke-width="2.7" style="--p:translate(366.8px,61.3px) rotate(90deg);--q:translate(350.1px,68.3px) rotate(107.3deg);--l:44.9;--m:35.8;animation-delay:0.5s"/>
+<path class="t11" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(384.7px,55.2px) rotate(0deg);--q:translate(383.1px,48.3px) rotate(-12.4deg);--l:45.9;--m:27.7;animation-delay:0.5s"/>
+<path class="t11" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(430.6px,55.2px) rotate(90deg);--q:translate(442.5px,75.3px) rotate(71.8deg);--l:57.1;--m:46.1;animation-delay:0.5s"/>
+<path class="t11" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(430.6px,112.3px) rotate(180deg);--q:translate(440.3px,138px) rotate(213.1deg);--l:45.9;--m:32.8;animation-delay:0.5s"/>
+<path class="t11" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(384.7px,112.3px) rotate(-90deg);--q:translate(381.9px,86.5px) rotate(-124.6deg);--l:57.1;--m:38.8;animation-delay:0.5s"/>
+<path class="t11" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(440.8px,55.2px) rotate(0deg);--q:translate(460.3px,80.3px) rotate(-26deg);--l:45.9;--m:40.9;animation-delay:0.6s"/>
+<path class="t11" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(486.7px,55.2px) rotate(90deg);--q:translate(499px,87.1px) rotate(133.9deg);--l:57.1;--m:35.9;animation-delay:0.6s"/>
+<path class="t11" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(486.7px,112.3px) rotate(180deg);--q:translate(499.7px,85.7px) rotate(154.3deg);--l:45.9;--m:40.7;animation-delay:0.6s"/>
+<path class="t11" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(440.8px,112.3px) rotate(-90deg);--q:translate(458.7px,93.7px) rotate(-99deg);--l:57.1;--m:40;animation-delay:0.6s"/>
+<path class="t11" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(496.9px,55.2px) rotate(0deg);--q:translate(511.1px,29.6px) rotate(3.8deg);--l:45.9;--m:24.2;animation-delay:0.6s"/>
+<path class="t11" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(542.8px,55.2px) rotate(90deg);--q:translate(533.2px,89.4px) rotate(58.8deg);--l:57.1;--m:44.2;animation-delay:0.7s"/>
+<path class="t11" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(542.8px,112.3px) rotate(180deg);--q:translate(521.3px,116.8px) rotate(137.1deg);--l:45.9;--m:28.5;animation-delay:0.6s"/>
+<path class="t11" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(496.9px,112.3px) rotate(-90deg);--q:translate(481.8px,97.3px) rotate(-115.6deg);--l:57.1;--m:36.4;animation-delay:0.6s"/>
+<path class="t11" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(553px,55.2px) rotate(0deg);--q:translate(544px,53.4px) rotate(-15deg);--l:45.9;--m:32.1;animation-delay:0.7s"/>
+<path class="t11" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(598.9px,55.2px) rotate(90deg);--q:translate(609.4px,71.2px) rotate(86.9deg);--l:57.1;--m:42.8;animation-delay:0.7s"/>
+<path class="t11" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(598.9px,112.3px) rotate(180deg);--q:translate(577.2px,92.1px) rotate(149.4deg);--l:45.9;--m:35.4;animation-delay:0.7s"/>
+<path class="t11" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(553px,112.3px) rotate(-90deg);--q:translate(562.2px,98.1px) rotate(-113deg);--l:57.1;--m:42.3;animation-delay:0.7s"/>
+<path class="t11" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(609.1px,55.2px) rotate(0deg);--q:translate(611.2px,62.8px) rotate(11.6deg);--l:45.9;--m:27.1;animation-delay:0.8s"/>
+<path class="t11" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(655px,55.2px) rotate(90deg);--q:translate(672.8px,40.1px) rotate(93.6deg);--l:57.1;--m:45.9;animation-delay:0.8s"/>
+<path class="t11" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(655px,112.3px) rotate(180deg);--q:translate(647.2px,110.3px) rotate(159.4deg);--l:45.9;--m:28.4;animation-delay:0.8s"/>
+<path class="t11" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(609.1px,112.3px) rotate(-90deg);--q:translate(586.4px,104px) rotate(-45.1deg);--l:57.1;--m:28.8;animation-delay:0.8s"/>
+<path class="t21" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(124.6px,128.6px) rotate(0deg);--q:translate(144.4px,126.1px) rotate(14.8deg);--l:45.9;--m:34.2;animation-delay:0.2s"/>
+<path class="t21" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(170.5px,128.6px) rotate(90deg);--q:translate(155.6px,141.4px) rotate(71.3deg);--l:57.1;--m:31.9;animation-delay:0.2s"/>
+<path class="t21" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(170.5px,185.7px) rotate(180deg);--q:translate(145.4px,206.7px) rotate(191.6deg);--l:45.9;--m:34;animation-delay:0.2s"/>
+<path class="t21" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(124.6px,185.7px) rotate(-90deg);--q:translate(129.5px,158.6px) rotate(-58.7deg);--l:57.1;--m:50.8;animation-delay:0.2s"/>
+<path class="t21" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(180.7px,128.6px) rotate(0deg);--q:translate(203.2px,122.9px) rotate(26.9deg);--l:45.9;--m:24.4;animation-delay:0.3s"/>
+<path class="t21" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(226.6px,128.6px) rotate(90deg);--q:translate(229.6px,146.4px) rotate(64.4deg);--l:57.1;--m:49.1;animation-delay:0.3s"/>
+<path class="t21" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(226.6px,185.7px) rotate(180deg);--q:translate(240.7px,198px) rotate(166.6deg);--l:45.9;--m:34.2;animation-delay:0.3s"/>
+<path class="t21" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(180.7px,185.7px) rotate(-90deg);--q:translate(182.9px,151.8px) rotate(-48.3deg);--l:57.1;--m:36.8;animation-delay:0.2s"/>
+<path class="t21" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(236.8px,128.6px) rotate(0deg);--q:translate(254.9px,137.4px) rotate(-21.9deg);--l:45.9;--m:28.3;animation-delay:0.3s"/>
+<path class="t21" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(282.7px,128.6px) rotate(90deg);--q:translate(270.3px,115.2px) rotate(104.9deg);--l:57.1;--m:35.8;animation-delay:0.4s"/>
+<path class="t21" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(282.7px,185.7px) rotate(180deg);--q:translate(249.6px,159.8px) rotate(146.6deg);--l:45.9;--m:23;animation-delay:0.3s"/>
+<path class="t21" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(236.8px,185.7px) rotate(-90deg);--q:translate(212.9px,196.6px) rotate(-63.2deg);--l:57.1;--m:43.6;animation-delay:0.3s"/>
+<path class="t21" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(292.9px,128.6px) rotate(0deg);--q:translate(286.8px,146.7px) rotate(-36.6deg);--l:45.9;--m:33.5;animation-delay:0.4s"/>
+<path class="t21" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(338.8px,128.6px) rotate(90deg);--q:translate(311.5px,130.3px) rotate(87.3deg);--l:57.1;--m:45.1;animation-delay:0.4s"/>
+<path class="t21" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(338.8px,185.7px) rotate(180deg);--q:translate(310.9px,158.6px) rotate(150.4deg);--l:45.9;--m:30.6;animation-delay:0.4s"/>
+<path class="t21" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(292.9px,185.7px) rotate(-90deg);--q:translate(323px,176.9px) rotate(-103.5deg);--l:57.1;--m:35.4;animation-delay:0.4s"/>
+<path class="t33" d="M0 0h17.3" stroke-width="2.7" style="--p:translate(307.1px,174.5px) rotate(0deg);--q:translate(287.1px,166.9px) rotate(-1.5deg);--l:17.3;--m:9.3;animation-delay:0.4s"/>
+<path class="t21" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(349px,128.6px) rotate(0deg);--q:translate(377.8px,145px) rotate(-22.4deg);--l:45.9;--m:32.7;animation-delay:0.5s"/>
+<path class="t21" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(394.9px,128.6px) rotate(90deg);--q:translate(372.2px,140.6px) rotate(55.9deg);--l:57.1;--m:46.4;animation-delay:0.5s"/>
+<path class="t21" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(394.9px,185.7px) rotate(180deg);--q:translate(405.6px,163.4px) rotate(186.6deg);--l:45.9;--m:39.6;animation-delay:0.5s"/>
+<path class="t21" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(349px,185.7px) rotate(-90deg);--q:translate(377.3px,166.3px) rotate(-106.3deg);--l:57.1;--m:49.3;animation-delay:0.4s"/>
+<path class="t21" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(405.1px,128.6px) rotate(0deg);--q:translate(435.8px,103.4px) rotate(-3.2deg);--l:45.9;--m:30.5;animation-delay:0.5s"/>
+<path class="t21" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(451px,128.6px) rotate(90deg);--q:translate(453.4px,145.2px) rotate(97.1deg);--l:57.1;--m:49;animation-delay:0.6s"/>
+<path class="t21" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(451px,185.7px) rotate(180deg);--q:translate(455.5px,168.9px) rotate(152.1deg);--l:45.9;--m:31;animation-delay:0.5s"/>
+<path class="t21" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(405.1px,185.7px) rotate(-90deg);--q:translate(380.5px,160.7px) rotate(-94deg);--l:57.1;--m:45.2;animation-delay:0.5s"/>
+<path class="t21" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(461.2px,128.6px) rotate(0deg);--q:translate(475px,134px) rotate(13deg);--l:45.9;--m:23.1;animation-delay:0.6s"/>
+<path class="t21" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(507.1px,128.6px) rotate(90deg);--q:translate(505.2px,160.7px) rotate(53.1deg);--l:57.1;--m:31.9;animation-delay:0.6s"/>
+<path class="t21" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(507.1px,185.7px) rotate(180deg);--q:translate(500.5px,188.8px) rotate(170deg);--l:45.9;--m:24.4;animation-delay:0.6s"/>
+<path class="t21" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(461.2px,185.7px) rotate(-90deg);--q:translate(488.4px,196.6px) rotate(-93.5deg);--l:57.1;--m:41.5;animation-delay:0.6s"/>
+<path class="t33" d="M0 0h17.3" stroke-width="2.7" style="--p:translate(475.4px,174.5px) rotate(0deg);--q:translate(490.7px,155.5px) rotate(33.1deg);--l:17.3;--m:15.3;animation-delay:0.6s"/>
+<path class="t21" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(517.3px,128.6px) rotate(0deg);--q:translate(516px,111px) rotate(-0.3deg);--l:45.9;--m:36.6;animation-delay:0.7s"/>
+<path class="t21" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(563.2px,128.6px) rotate(90deg);--q:translate(548.1px,122.2px) rotate(102.7deg);--l:57.1;--m:47;animation-delay:0.7s"/>
+<path class="t21" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(563.2px,185.7px) rotate(180deg);--q:translate(565px,186.5px) rotate(137.3deg);--l:45.9;--m:25.8;animation-delay:0.7s"/>
+<path class="t21" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(517.3px,185.7px) rotate(-90deg);--q:translate(494.1px,176.8px) rotate(-90.9deg);--l:57.1;--m:49.9;animation-delay:0.6s"/>
+<path class="t21" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(573.4px,128.6px) rotate(0deg);--q:translate(592.6px,141px) rotate(-7.5deg);--l:45.9;--m:32.3;animation-delay:0.7s"/>
+<path class="t21" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(619.3px,128.6px) rotate(90deg);--q:translate(640.7px,119.7px) rotate(115.7deg);--l:57.1;--m:32.4;animation-delay:0.8s"/>
+<path class="t21" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(619.3px,185.7px) rotate(180deg);--q:translate(590.1px,215.6px) rotate(225deg);--l:45.9;--m:24.4;animation-delay:0.7s"/>
+<path class="t21" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(573.4px,185.7px) rotate(-90deg);--q:translate(562.5px,194.9px) rotate(-79.4deg);--l:57.1;--m:45.5;animation-delay:0.7s"/>
+<path class="t11" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(153.1px,202px) rotate(0deg);--q:translate(174.1px,223.9px) rotate(-2.5deg);--l:45.9;--m:38;animation-delay:0.2s"/>
+<path class="t11" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(199px,202px) rotate(90deg);--q:translate(206.6px,211.2px) rotate(80.9deg);--l:57.1;--m:45.7;animation-delay:0.2s"/>
+<path class="t11" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(199px,259.2px) rotate(180deg);--q:translate(178.9px,239.6px) rotate(147.3deg);--l:45.9;--m:29.9;animation-delay:0.2s"/>
+<path class="t11" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(153.1px,259.2px) rotate(-90deg);--q:translate(135.6px,249px) rotate(-54.9deg);--l:57.1;--m:51;animation-delay:0.2s"/>
+<path class="t11" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(209.2px,202px) rotate(0deg);--q:translate(207.1px,202px) rotate(-26.6deg);--l:45.9;--m:26.7;animation-delay:0.3s"/>
+<path class="t11" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(255.1px,202px) rotate(90deg);--q:translate(236px,196.2px) rotate(82.2deg);--l:57.1;--m:32.6;animation-delay:0.3s"/>
+<path class="t11" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(255.1px,259.2px) rotate(180deg);--q:translate(253.4px,232.8px) rotate(149.9deg);--l:45.9;--m:27.6;animation-delay:0.3s"/>
+<path class="t11" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(209.2px,259.2px) rotate(-90deg);--q:translate(196.8px,251.7px) rotate(-113.3deg);--l:57.1;--m:48.5;animation-delay:0.3s"/>
+<path class="t11" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(265.3px,202px) rotate(0deg);--q:translate(257.8px,199.5px) rotate(-26.5deg);--l:45.9;--m:39.6;animation-delay:0.4s"/>
+<path class="t11" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(311.2px,202px) rotate(90deg);--q:translate(333px,207.1px) rotate(121.3deg);--l:57.1;--m:39.9;animation-delay:0.4s"/>
+<path class="t11" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(311.2px,259.2px) rotate(180deg);--q:translate(323.9px,269.1px) rotate(170.5deg);--l:45.9;--m:31.1;animation-delay:0.4s"/>
+<path class="t11" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(265.3px,259.2px) rotate(-90deg);--q:translate(266.6px,223.6px) rotate(-131deg);--l:57.1;--m:43.7;animation-delay:0.3s"/>
+<path class="t11" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(321.4px,202px) rotate(0deg);--q:translate(307.6px,195.2px) rotate(40.6deg);--l:45.9;--m:34.3;animation-delay:0.4s"/>
+<path class="t11" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(367.3px,202px) rotate(90deg);--q:translate(377.5px,190.8px) rotate(78.5deg);--l:57.1;--m:32.6;animation-delay:0.5s"/>
+<path class="t11" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(367.3px,259.2px) rotate(180deg);--q:translate(350.5px,253.2px) rotate(142.5deg);--l:45.9;--m:36.9;animation-delay:0.4s"/>
+<path class="t11" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(321.4px,259.2px) rotate(-90deg);--q:translate(287.7px,233.2px) rotate(-64.2deg);--l:57.1;--m:43.8;animation-delay:0.4s"/>
+<path class="t11" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(377.5px,202px) rotate(0deg);--q:translate(374.3px,189.1px) rotate(-11deg);--l:45.9;--m:29.9;animation-delay:0.5s"/>
+<path class="t11" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(423.4px,202px) rotate(90deg);--q:translate(426.7px,196.9px) rotate(133.4deg);--l:57.1;--m:47.4;animation-delay:0.5s"/>
+<path class="t11" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(423.4px,259.2px) rotate(180deg);--q:translate(417.6px,274.2px) rotate(217deg);--l:45.9;--m:40.8;animation-delay:0.5s"/>
+<path class="t11" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(377.5px,259.2px) rotate(-90deg);--q:translate(381.3px,240.7px) rotate(-95.2deg);--l:57.1;--m:38.6;animation-delay:0.5s"/>
+<path class="t11" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(433.6px,202px) rotate(0deg);--q:translate(423.9px,219.3px) rotate(-18.1deg);--l:45.9;--m:32.3;animation-delay:0.6s"/>
+<path class="t11" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(479.5px,202px) rotate(90deg);--q:translate(488.4px,240.4px) rotate(66.5deg);--l:57.1;--m:33.5;animation-delay:0.6s"/>
+<path class="t11" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(479.5px,259.2px) rotate(180deg);--q:translate(476.5px,289.5px) rotate(224.7deg);--l:45.9;--m:23.6;animation-delay:0.6s"/>
+<path class="t11" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(433.6px,259.2px) rotate(-90deg);--q:translate(417.5px,221.2px) rotate(-76.5deg);--l:57.1;--m:32.6;animation-delay:0.5s"/>
+<path class="t11" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(489.7px,202px) rotate(0deg);--q:translate(488px,204.6px) rotate(38deg);--l:45.9;--m:35.6;animation-delay:0.6s"/>
+<path class="t11" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(535.6px,202px) rotate(90deg);--q:translate(548px,211.2px) rotate(78.7deg);--l:57.1;--m:28.9;animation-delay:0.7s"/>
+<path class="t11" d="M0 0h45.9" stroke-width="2.7" style="--p:translate(535.6px,259.2px) rotate(180deg);--q:translate(534.9px,277.6px) rotate(178.6deg);--l:45.9;--m:34.2;animation-delay:0.6s"/>
+<path class="t11" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(489.7px,259.2px) rotate(-90deg);--q:translate(498.8px,242px) rotate(-114.4deg);--l:57.1;--m:28.6;animation-delay:0.6s"/>
+<path class="t21" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(238.8px,275.5px) rotate(0deg);--q:translate(257.7px,283.7px) rotate(-30.7deg);--l:57.1;--m:30;animation-delay:0.3s"/>
+<path class="t21" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(295.9px,275.5px) rotate(0deg);--q:translate(321.6px,282.4px) rotate(43.8deg);--l:57.1;--m:47.5;animation-delay:0.4s"/>
+<path class="t21" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(353px,275.5px) rotate(0deg);--q:translate(347.9px,250.2px) rotate(10.2deg);--l:57.1;--m:35.2;animation-delay:0.5s"/>
+<path class="t21" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(410.2px,275.5px) rotate(0deg);--q:translate(453.5px,288.3px) rotate(-45.8deg);--l:57.1;--m:30.7;animation-delay:0.5s"/>
+<path class="t21" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(467.3px,275.5px) rotate(0deg);--q:translate(450px,261.9px) rotate(-24deg);--l:57.1;--m:44.3;animation-delay:0.6s"/>
+<path class="t21" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(524.4px,275.5px) rotate(90deg);--q:translate(533.8px,310.1px) rotate(73.1deg);--l:57.1;--m:41.5;animation-delay:0.7s"/>
+<path class="t21" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(524.4px,332.6px) rotate(180deg);--q:translate(512.8px,352.3px) rotate(169.1deg);--l:57.1;--m:45.8;animation-delay:0.6s"/>
+<path class="t21" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(467.3px,332.6px) rotate(180deg);--q:translate(465.9px,316.1px) rotate(166.4deg);--l:57.1;--m:33.2;animation-delay:0.5s"/>
+<path class="t21" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(410.2px,332.6px) rotate(180deg);--q:translate(376.2px,309.1px) rotate(177.7deg);--l:57.1;--m:40.6;animation-delay:0.5s"/>
+<path class="t21" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(353px,332.6px) rotate(180deg);--q:translate(347.6px,322.3px) rotate(134.6deg);--l:57.1;--m:50.4;animation-delay:0.4s"/>
+<path class="t21" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(295.9px,332.6px) rotate(180deg);--q:translate(285.4px,325.8px) rotate(190.3deg);--l:57.1;--m:32.2;animation-delay:0.3s"/>
+<path class="t21" d="M0 0h57.1" stroke-width="2.7" style="--p:translate(238.8px,332.6px) rotate(-90deg);--q:translate(249.9px,332.7px) rotate(-122.3deg);--l:57.1;--m:46.4;animation-delay:0.3s"/>
+</svg>
