@@ -4,100 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>nickburser122</title>
-<meta name="description" content="An Android launcher, browser tools and experimental apps. None sends the contents of a file to a server.">
+<meta name="description" content="An Android launcher, a randomizer, typing and reaction trainers, and tools for clinic planning, health-insurance prices and data files. None sends the contents of a file to a server.">
 <meta property="og:title" content="nickburser122">
-<meta property="og:description" content="An Android launcher, browser tools and experimental apps. None sends the contents of a file to a server.">
+<meta property="og:description" content="An Android launcher, a randomizer, typing and reaction trainers, and tools for clinic planning, health-insurance prices and data files. None sends the contents of a file to a server.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#EEF2EE" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0C1310" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M5 9h22M5 16h22M5 23h22M11 5v22M21 5v22' fill='none' stroke='%230A7A55' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
 <script>document.documentElement.classList.add('js')</script>
-<style>
-:root{--bg:#EEF2EE;--bar:#6F8278;--ink:#13221B;--acc:#0A7A55;--mut:#4F6157;--rule:rgba(19,34,27,.2);--hair:rgba(19,34,27,.1);--band:0px;--lab:8.4rem;--gut:28px;--ease:cubic-bezier(.2,.7,.2,1);--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;color-scheme:light dark}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0C1310;--bar:#7A9084;--ink:#E4ECE6;--acc:#5BCB9D;--mut:#9FB0A6;--rule:rgba(228,236,230,.2);--hair:rgba(228,236,230,.1)}}
-:root[data-theme="dark"]{--bg:#0C1310;--bar:#7A9084;--ink:#E4ECE6;--acc:#5BCB9D;--mut:#9FB0A6;--rule:rgba(228,236,230,.2);--hair:rgba(228,236,230,.1)}
-.js{--band:230px}
-*,*::before,*::after{box-sizing:border-box}
-html{background:var(--bg);-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body{margin:0;color:var(--ink);font:17px/1.6 var(--serif);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-::selection{background:var(--ink);color:var(--bg)}
-
-canvas{position:absolute;top:0;left:0;width:100%;height:var(--band);display:block;touch-action:pan-y;-webkit-mask-image:linear-gradient(#000 46%,transparent 97%);mask-image:linear-gradient(#000 46%,transparent 97%)}
-.sheet{position:relative;max-width:1180px;margin:0 auto;padding:max(56px,calc(var(--band) - 30px)) 22px 80px}
-
-.top{margin-bottom:44px}
-h1{margin:0 0 16px;font:600 12px/1.6 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
-.lede{margin:0;max-width:19em;font-size:clamp(27px,4.3vw,54px);line-height:1.14;letter-spacing:-.012em;text-wrap:balance}
-
-a{color:inherit;text-decoration:underline;text-decoration-color:var(--acc);text-decoration-thickness:1px;text-underline-offset:4px;transition:color .25s ease}
-a:hover{color:var(--acc)}
-a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:2px}
-
-.rail{margin:0 0 36px}
-.rail ol{position:relative;display:flex;flex-wrap:wrap;gap:2px 20px;margin:0;padding:0;list-style:none;counter-reset:idx}
-.rail li{counter-increment:idx}
-.rail a{display:inline-flex;align-items:baseline;gap:8px;padding:4px 0;font:13px/1.5 var(--sans);color:var(--mut);text-decoration:none}
-.rail a::before{content:counter(idx,decimal-leading-zero);font:11px/1 var(--mono);opacity:.72}
-.rail a:hover,.rail a[aria-current]{color:var(--ink)}
-
-.col{min-width:0;counter-reset:tool}
-.tool{position:relative;padding:40px 0 52px;counter-increment:tool}
-.tool::before,.row::before,footer::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;transform-origin:0 50%;transition:transform 1.2s var(--ease),opacity 1.2s ease,background-color 1.2s ease;transition-delay:var(--w,0ms)}
-.tool::before,footer::before{background:var(--rule)}
-.row::before{background:var(--hair)}
-.row.gap::before{height:1.5px;border-radius:1px;background:var(--bar);opacity:.6;transform:rotate(-.3deg) scaleX(.88)}
-.js .tool:not(.in)::before,.js .row:not(.in)::before,.js footer:not(.in)::before{background:var(--bar);opacity:.42;transform:translate(var(--dx,0px),var(--dy,0px)) rotate(var(--dr,0deg)) scaleX(var(--m,1))}
-
-.head{display:grid;grid-template-columns:var(--lab) minmax(0,1fr) auto;column-gap:var(--gut);align-items:baseline}
-.head::before{content:counter(tool,decimal-leading-zero);font:12px/1 var(--mono);letter-spacing:.06em;color:var(--mut)}
-h2{margin:0;font-size:clamp(30px,3.5vw,44px);line-height:1.1;font-weight:400;letter-spacing:-.012em}
-h2 a{padding-bottom:.05em;text-decoration:none;background:linear-gradient(var(--acc),var(--acc)) 0 100%/0 1px no-repeat,linear-gradient(var(--bar),var(--bar)) 0 100%/100% 1px no-repeat;transition:background-size .7s var(--ease),color .25s ease}
-h2 a:hover{color:inherit;background-size:100% 1px,100% 1px}
-.host{font:12px/1.5 var(--mono);color:var(--mut);text-align:right;overflow-wrap:anywhere}
-.what{margin:18px 0 0 calc(var(--lab) + var(--gut));max-width:33em;font-size:20px;line-height:1.45;text-wrap:pretty}
-
-dl{margin:28px 0 0}
-.row{position:relative;display:grid;grid-template-columns:var(--lab) minmax(0,1fr);column-gap:var(--gut);align-items:baseline;padding:13px 0 15px}
-dt{font:600 11px/1.5 var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--mut)}
-.gap dt{color:var(--acc)}
-dd{margin:0;max-width:40em;font-size:16.5px;line-height:1.6;text-wrap:pretty}
-code{font:.86em var(--mono);overflow-wrap:anywhere}
-
-footer{position:relative;padding:30px 0 0 calc(var(--lab) + var(--gut));font-size:16px;color:var(--mut)}
-footer p{margin:0 0 8px;max-width:41em}
-
-@media (min-width:900px){
-.js{--band:clamp(280px,42vh,400px)}
-.sheet{padding-left:48px;padding-right:48px}
-.top{margin-bottom:60px}
-.what{font-size:21px}
-}
-@supports (height:1svh){
-@media (min-width:900px){.js{--band:clamp(280px,42svh,400px)}}
-}
-@media (min-width:1060px){
-.frame{display:grid;grid-template-columns:168px minmax(0,1fr);column-gap:72px;align-items:start}
-.rail{position:sticky;top:0;margin:0;padding-top:44px}
-.rail ol{display:block;border-left:1px solid var(--hair)}
-.rail ol::before{content:"";position:absolute;left:-1px;top:0;width:1px;height:var(--h,0px);background:var(--ink);opacity:var(--o,0);transform:translateY(var(--y,0px));transition:transform .55s var(--ease),height .55s var(--ease),opacity .4s ease}
-.rail a{display:flex;padding:5px 0 5px 16px}
-}
-@media (max-width:640px){
-.head{grid-template-columns:minmax(0,1fr);row-gap:8px}
-.host{text-align:left}
-.what{margin-left:0}
-.row{display:block}
-dt{margin-bottom:3px}
-footer{padding-left:0}
-}
-@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
-@media print{
-canvas,.rail{display:none}
-.sheet{padding-top:0}
-.js .tool:not(.in)::before,.js .row:not(.in)::before,.js footer:not(.in)::before{background:var(--rule);opacity:1;transform:none}
-}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <canvas id="field" aria-hidden="true"></canvas>
@@ -105,10 +20,9 @@ canvas,.rail{display:none}
 <main class="sheet">
 <header class="top">
 <h1>nickburser122</h1>
-<p class="lede">An Android launcher, browser tools and experimental apps. None sends the contents of a file to a server.</p>
+<p class="lede">An Android launcher, a randomizer, typing and reaction trainers, and tools for clinic planning, health-insurance prices and data files. None sends the contents of a file to a server.</p>
 </header>
 
-<div class="frame">
 <nav class="rail" aria-label="Tools">
 <ol>
 <li><a href="#tacit">Tacit</a></li>
@@ -124,12 +38,9 @@ canvas,.rail{display:none}
 </ol>
 </nav>
 
-<div class="col">
 <article class="tool" id="tacit">
-<header class="head">
 <h2><a href="https://github.com/nickburser122/tacit">Tacit</a></h2>
 <span class="host">github.com/nickburser122/tacit</span>
-</header>
 <p class="what">Android launcher: one field opens apps, contacts, files, settings screens and snippets, with Arabic-aware search.</p>
 <dl>
 <div class="row"><dt>Network</dt><dd>None. No INTERNET permission is declared, and <code>RepoRulesTest</code> fails the build if one appears. The web prefixes <code>ddg</code>, <code>g</code>, <code>w</code>, <code>yt</code> and <code>map</code> open the query in the browser.</dd></div>
@@ -143,10 +54,8 @@ canvas,.rail{display:none}
 </article>
 
 <article class="tool" id="randomizer">
-<header class="head">
 <h2><a href="https://github.com/nickburser122/randomizer">randomizer</a></h2>
 <span class="host">github.com/nickburser122/randomizer</span>
-</header>
 <p class="what">Makes passwords, fake-data tables, random picks, dice rolls, tokens, color palettes and placeholder text.</p>
 <dl>
 <div class="row"><dt>Network</dt><dd>None. The page makes no network calls; fonts and the word list are in the file.</dd></div>
@@ -159,10 +68,8 @@ canvas,.rail{display:none}
 </article>
 
 <article class="tool" id="reaction-time">
-<header class="head">
 <h2><a href="https://reaction-time-lite.vercel.app">Reaction Time</a></h2>
 <span class="host">reaction-time-lite.vercel.app</span>
-</header>
 <p class="what">Trainer for reaction speed, focus and memory with thirteen tests: reaction, go/no-go, choice, Stroop, flanker, aim, timing, track, sequence, digits, grid, order and n-back.</p>
 <dl>
 <div class="row"><dt>Network</dt><dd>None. Every request goes to the app's own origin, and the fonts are local files.</dd></div>
@@ -175,10 +82,8 @@ canvas,.rail{display:none}
 </article>
 
 <article class="tool" id="tarq">
-<header class="head">
 <h2><a href="https://typing-practice-wine-eta.vercel.app">Tarq</a></h2>
 <span class="host">typing-practice-wine-eta.vercel.app</span>
-</header>
 <p class="what">Typing trainer in English and Arabic, built into one <code>index.html</code>.</p>
 <dl>
 <div class="row"><dt>Network</dt><dd>None. The Content Security Policy sets <code>connect-src 'none'</code>, and the build fails on <code>fetch</code>, <code>XMLHttpRequest</code>, <code>sendBeacon</code> and <code>WebSocket</code> in the source.</dd></div>
@@ -191,10 +96,8 @@ canvas,.rail{display:none}
 </article>
 
 <article class="tool" id="waymark">
-<header class="head">
 <h2><a href="https://waymark-hazel.vercel.app">Waymark</a></h2>
 <span class="host">waymark-hazel.vercel.app</span>
-</header>
 <p class="what">A care-routing and clinic-flow tool. Every feature runs through one shared six-stage pipeline: demand, capacity, queue, gate or risk, score, decision.</p>
 <dl>
 <div class="row"><dt>Network</dt><dd>None. The code names no external host, and the fonts are files in the repository.</dd></div>
@@ -207,10 +110,8 @@ canvas,.rail{display:none}
 </article>
 
 <article class="tool" id="cadence">
-<header class="head">
 <h2><a href="https://alt-plan-maker.vercel.app">Cadence</a></h2>
 <span class="host">alt-plan-maker.vercel.app</span>
-</header>
 <p class="what">Builds visit rotations for teams visiting facilities, in English and Arabic.</p>
 <dl>
 <div class="row"><dt>Network</dt><dd>Fetches <code>data/complete_data.json</code> from its own origin, and fonts from fonts.googleapis.com and fonts.gstatic.com. A history file is fetched only when <code>data/app-config.json</code> names one.</dd></div>
@@ -223,10 +124,8 @@ canvas,.rail{display:none}
 </article>
 
 <article class="tool" id="daleel">
-<header class="head">
 <h2><a href="https://460-prices.vercel.app">Daleel</a></h2>
 <span class="host">460-prices.vercel.app</span>
-</header>
 <p class="what">Searches 2,714 records from Egypt's Health Insurance Organization price lists (decrees 460/2024 and 996/2020), with a source and a confidence score on every amount.</p>
 <dl>
 <div class="row"><dt>Network</dt><dd>Loads Google Fonts. The price data are files served from its own origin.</dd></div>
@@ -238,10 +137,8 @@ canvas,.rail{display:none}
 </article>
 
 <article class="tool" id="ag-search">
-<header class="head">
 <h2><a href="https://ag-search.vercel.app">AG Search</a></h2>
 <span class="host">ag-search.vercel.app</span>
-</header>
 <p class="what">Typo-tolerant lookup over 1,121 formulary items: 977 free and 144 paid with a patient contribution.</p>
 <dl>
 <div class="row"><dt>Network</dt><dd>Loads Google Fonts. The formulary is a file served from its own origin.</dd></div>
@@ -253,10 +150,8 @@ canvas,.rail{display:none}
 </article>
 
 <article class="tool" id="bayan">
-<header class="head">
 <h2><a href="https://bayan-mauve.vercel.app">Bayan</a></h2>
 <span class="host">bayan-mauve.vercel.app</span>
-</header>
 <p class="what">Analyses health-insurance pharmacy cost reports from xlsx, xls and xlsm files, in Arabic.</p>
 <dl>
 <div class="row"><dt>Network</dt><dd>Loads Google Fonts. The app's own code makes no request, so files are read in the browser and not uploaded.</dd></div>
@@ -268,10 +163,8 @@ canvas,.rail{display:none}
 </article>
 
 <article class="tool" id="duckbench">
-<header class="head">
 <h2><a href="https://duckbench.vercel.app">Duckbench</a></h2>
 <span class="host">duckbench.vercel.app</span>
-</header>
 <p class="what">Cleans, reshapes, joins and exports CSV, Excel and Parquet files in two engines: Full (DuckDB-WASM, every transform) and Express (Arquero, common transforms, CSV and Excel only).</p>
 <dl>
 <div class="row"><dt>Network</dt><dd>Loads DuckDB-WASM and Arquero from cdn.jsdelivr.net. It calls registry.npmjs.org for the latest DuckDB version when asked, and extensions.duckdb.org when Full first needs an extension. The page's security policy blocks Custom SQL steps from reaching any other site.</dd></div>
@@ -286,228 +179,10 @@ canvas,.rail{display:none}
 <p>The code is written with AI models. The Checked and Not checked lines state how far each tool was verified.</p>
 <p><a href="https://github.com/nickburser122?tab=repositories">All repositories</a> · Main account: <a href="https://github.com/datakid">datakid</a></p>
 </footer>
-</div>
-</div>
 </main>
 
-<script>
-(function(){
-var root=document.documentElement;
-var cv=document.getElementById('field'),cx=cv.getContext('2d');
-var still=matchMedia('(prefers-reduced-motion: reduce)');
-var dark=matchMedia('(prefers-color-scheme: dark)');
-var W=0,H=0,R=130,edges=[],C={bar:'',ink:'',out:''};
-var px=0,py=0,lx=0,ly=0,held=false,running=false,seen=true,placed=false,born=0,last=0;
-
-function unit(v){return v<0?0:v>1?1:v}
-function ease(v){return v*v*(3-2*v)}
-function rnd(a,b){return a+Math.random()*(b-a)}
-function hash(n){
-n=Math.imul(n^(n>>>15),2246822507);
-n=Math.imul(n^(n>>>13),3266489909);
-return((n^(n>>>16))>>>0)/4294967296;
-}
-function span(s,a,b){return a+hash(s)*(b-a)}
-function clear(c){
-var m=/^#([0-9a-f]{6})$/i.exec(c);
-if(!m)return 'rgba(0,0,0,0)';
-var n=parseInt(m[1],16);
-return 'rgba('+(n>>16)+','+(n>>8&255)+','+(n&255)+',0)';
-}
-function palette(){
-var s=getComputedStyle(root);
-C.bar=s.getPropertyValue('--bar').trim();
-C.ink=s.getPropertyValue('--ink').trim();
-C.out=clear(C.ink);
-}
-function edge(k,r,c,x,y,L,rot){
-var s=(k*100003+r*613+c*31+1)*8;
-edges.push({x:x,y:y,L:L,rot:rot,dx:span(s,-12,12),dy:span(s+1,-12,12),dr:span(s+2,-0.6,0.6),m:span(s+3,0.55,0.9),ph:span(s+4,0,6.283),sp:span(s+5,0.6,1.2),t:0});
-}
-function build(){
-var dpr=Math.min(window.devicePixelRatio||1,2),w=cv.clientWidth,h=cv.clientHeight,r,c;
-if(!w||!h)return;
-W=w;H=h;
-cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);
-cx.setTransform(dpr,0,0,dpr,0,0);
-var small=W<560,gw=small?72:104,gh=small?30:36;
-var cols=Math.ceil(W/gw)+1,rows=Math.max(2,Math.ceil((H-gh/2)/gh));
-var x0=(W-cols*gw)/2,y0=gh/2;
-R=Math.max(100,Math.min(180,H*0.46));
-edges=[];
-for(r=0;r<=rows;r++)for(c=0;c<cols;c++)edge(0,r,c,x0+(c+0.5)*gw,y0+r*gh,gw,0);
-for(r=0;r<rows;r++)for(c=0;c<=cols;c++)edge(1,r,c,x0+c*gw,y0+(r+0.5)*gh,gh,Math.PI/2);
-placed=false;
-kick();
-}
-function line(x,y,hx,hy){
-cx.beginPath();
-cx.moveTo(x-hx,y-hy);
-cx.lineTo(x+hx,y+hy);
-cx.stroke();
-}
-function draw(now){
-var rm=still.matches,i,b,e,u,v,x,y,a,h,hx,hy,g;
-cx.clearRect(0,0,W,H);
-cx.save();
-cx.translate(lx,ly);
-cx.scale(1.5,1);
-g=cx.createRadialGradient(0,0,0,0,0,R*1.35);
-g.addColorStop(0,C.ink);
-g.addColorStop(1,C.out);
-cx.globalAlpha=0.055*(rm?1:ease(unit((now-born)/1400)));
-cx.fillStyle=g;
-cx.fillRect(-R*1.35,-R*1.35,R*2.7,R*2.7);
-cx.restore();
-cx.lineCap='round';
-cx.lineWidth=1.5;
-for(i=0;i<edges.length;i++){
-b=edges[i];
-v=rm?1:ease(unit((now-born-b.x/W*700)/900));
-if(v<=0)continue;
-e=ease(b.t);u=1-e;
-a=b.rot+b.dr*u+(rm?0:Math.sin(now*0.0006*b.sp+b.ph)*0.04*u);
-x=b.x+b.dx*u;y=b.y+b.dy*u;
-h=b.L*(b.m+(1-b.m)*e)/2*v;
-hx=Math.cos(a)*h;hy=Math.sin(a)*h;
-cx.globalAlpha=(0.34+0.3*e)*v;
-cx.strokeStyle=C.bar;
-line(x,y,hx,hy);
-if(e>0.02){
-cx.globalAlpha=0.6*e*e*v;
-cx.strokeStyle=C.ink;
-line(x,y,hx,hy);
-}
-}
-cx.globalAlpha=1;
-}
-function frame(now){
-running=false;
-if(document.hidden||!seen||!W)return;
-if(!born)born=now;
-var rm=still.matches,dt=last?Math.min(64,now-last):16,fx,fy,q,k,i,b,dx,dy,tg;
-last=now;
-if(held){fx=px;fy=py}
-else if(rm){fx=W*0.62;fy=H*0.44}
-else{fx=W*(0.5+0.36*Math.sin(now*0.00016));fy=H*(0.44+0.14*Math.sin(now*0.00021+1.3))}
-q=rm||!placed?1:1-Math.exp(-dt/(held?110:700));
-lx+=(fx-lx)*q;ly+=(fy-ly)*q;placed=true;
-k=rm?1:1-Math.exp(-dt/170);
-for(i=0;i<edges.length;i++){
-b=edges[i];
-dx=(b.x-lx)/1.5;dy=b.y-ly;
-tg=unit(1.22-Math.sqrt(dx*dx+dy*dy)/R);
-b.t+=(tg-b.t)*k;
-}
-draw(now);
-if(!rm){running=true;requestAnimationFrame(frame)}
-}
-function kick(){
-if(!running){running=true;last=0;requestAnimationFrame(frame)}
-}
-function point(e){
-if(!seen){drop();return}
-var r=cv.getBoundingClientRect();
-px=e.clientX-r.left;
-py=Math.max(R*0.35,Math.min(e.clientY-r.top,r.height*0.62));
-held=true;
-kick();
-}
-function drop(){
-if(held){held=false;kick()}
-}
-function watch(mq,fn){
-if(mq.addEventListener)mq.addEventListener('change',fn);
-else if(mq.addListener)mq.addListener(fn);
-}
-
-addEventListener('pointermove',point);
-addEventListener('pointerdown',point);
-addEventListener('pointerup',function(e){if(e.pointerType!=='mouse')drop()});
-addEventListener('pointercancel',drop);
-addEventListener('blur',drop);
-document.addEventListener('mouseleave',drop);
-document.addEventListener('focusin',function(e){
-var t=e.target;
-if(!seen||!t.matches||!t.matches(':focus-visible'))return;
-var r=cv.getBoundingClientRect(),b=t.getBoundingClientRect();
-px=b.left+b.width/2-r.left;py=r.height*0.62;held=true;kick();
-});
-document.addEventListener('focusout',drop);
-document.addEventListener('visibilitychange',kick);
-watch(dark,function(){palette();kick()});
-watch(still,kick);
-if('IntersectionObserver' in window){
-new IntersectionObserver(function(en){seen=en[en.length-1].isIntersecting;kick()}).observe(cv);
-}
-palette();
-if('ResizeObserver' in window){
-new ResizeObserver(function(){palette();build()}).observe(cv);
-}else{
-addEventListener('resize',build);
-build();
-}
-
-var tools=[].slice.call(document.querySelectorAll('.tool'));
-var rules=[].slice.call(document.querySelectorAll('.tool,.row,footer'));
-var links=[].slice.call(document.querySelectorAll('.rail a'));
-var list=document.querySelector('.rail ol');
-var cur=-1,due=false;
-
-function settle(items){
-items.forEach(function(el,i){
-el.style.setProperty('--w',Math.min(i,8)*50+'ms');
-el.classList.add('in');
-});
-}
-rules.forEach(function(el){
-var s=el.style;
-s.setProperty('--dx',rnd(-8,8).toFixed(1)+'px');
-s.setProperty('--dy',rnd(-7,7).toFixed(1)+'px');
-s.setProperty('--dr',rnd(-1.1,1.1).toFixed(2)+'deg');
-s.setProperty('--m',rnd(0.55,0.88).toFixed(2));
-});
-if(still.matches||!('IntersectionObserver' in window)){
-settle(rules);
-}else{
-var io=new IntersectionObserver(function(en){
-var hit=[];
-en.forEach(function(e){
-if(e.isIntersecting){hit.push(e.target);io.unobserve(e.target)}
-});
-settle(hit);
-},{rootMargin:'0px 0px -8% 0px'});
-rules.forEach(function(el){io.observe(el)});
-}
-
-function mark(){
-var a=links[cur];
-if(!a){list.style.setProperty('--o','0');return}
-list.style.setProperty('--y',a.offsetTop+'px');
-list.style.setProperty('--h',a.offsetHeight+'px');
-list.style.setProperty('--o','1');
-}
-function track(){
-due=false;
-var at=innerHeight*0.38,n=-1,i;
-for(i=0;i<tools.length;i++){
-if(tools[i].getBoundingClientRect().top<=at)n=i;else break;
-}
-if(n>=0&&innerHeight+scrollY>=root.scrollHeight-2)n=tools.length-1;
-if(n!==cur){
-if(links[cur])links[cur].removeAttribute('aria-current');
-cur=n;
-if(links[cur])links[cur].setAttribute('aria-current','location');
-}
-mark();
-}
-function ask(){
-if(!due){due=true;requestAnimationFrame(track)}
-}
-addEventListener('scroll',ask,{passive:true});
-addEventListener('resize',ask);
-track();
-})();
-</script>
+<script src="field.js"></script>
+<script src="figures.js"></script>
+<script src="page.js"></script>
 </body>
 </html>

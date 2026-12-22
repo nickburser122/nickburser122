@@ -1,11 +1,13 @@
 <a href="https://nickburser122.github.io/nickburser122/">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/grid-dark.svg">
-<img src="assets/grid-light.svg" alt="Loose strokes. A patch of them settles into a table grid as it passes." width="100%">
+<img src="assets/grid-light.svg" alt="nickburser122, spelled in pen strokes." width="100%">
 </picture>
 </a>
 
-An Android launcher, browser tools and experimental apps. None sends the contents of a file to a server.
+An Android launcher, a randomizer, typing and reaction trainers, and tools for clinic planning, health-insurance prices and data files. None sends the contents of a file to a server.
+
+<a href="https://github.com/nickburser122/tacit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tacit-dark.svg"><img src="assets/tacit-light.svg" alt="One field with lines out to apps, a contact, a file, settings and a snippet." width="100%"></picture></a>
 
 ### [Tacit](https://github.com/nickburser122/tacit)
 
@@ -19,6 +21,8 @@ Android launcher: one field opens apps, contacts, files, settings screens and sn
 - Not checked: a real phone. None of the 35 on-device checks in `docs/HANDOFF.md` is ticked. `SettingsApplyTest` failed once in each of three milestones and passed on re-run; the cause is not found.
 - Source: [nickburser122/tacit](https://github.com/nickburser122/tacit)
 
+<a href="https://github.com/nickburser122/randomizer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/randomizer-dark.svg"><img src="assets/randomizer-light.svg" alt="Two dice." width="100%"></picture></a>
+
 ### [randomizer](https://github.com/nickburser122/randomizer)
 
 Makes passwords, fake-data tables, random picks, dice rolls, tokens, color palettes and placeholder text.
@@ -29,6 +33,8 @@ Makes passwords, fake-data tables, random picks, dice rolls, tokens, color palet
 - Checked 2026-11-28: `npm test` passes 116 of 116 in Node. `npm run smoke` passes 52 of 52 in headless Chromium, including an axe-core audit with no violations on any tab in either theme.
 - Not checked: a real screen reader. The hosted build in the real host; it is tested against a model of the host's limits.
 - Source: [nickburser122/randomizer](https://github.com/nickburser122/randomizer)
+
+<a href="https://reaction-time-lite.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/reaction-time-dark.svg"><img src="assets/reaction-time-light.svg" alt="A stopwatch dial with its hand stopped." width="100%"></picture></a>
 
 ### [Reaction Time](https://reaction-time-lite.vercel.app)
 
@@ -41,6 +47,8 @@ Trainer for reaction speed, focus and memory with thirteen tests: reaction, go/n
 - Not checked: the scoring and timing accuracy of any test; the repository has no tests.
 - Source: [nickburser122/reaction-time-lite](https://github.com/nickburser122/reaction-time-lite)
 
+<a href="https://typing-practice-wine-eta.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarq-dark.svg"><img src="assets/tarq-light.svg" alt="A keyboard with one key pressed." width="100%"></picture></a>
+
 ### [Tarq](https://typing-practice-wine-eta.vercel.app)
 
 Typing trainer in English and Arabic, built into one `index.html`.
@@ -51,6 +59,8 @@ Typing trainer in English and Arabic, built into one `index.html`.
 - Checked 2026-11-28: `npm test` passes 192 of 192 in Node. `npm run check` reports the module boundaries intact, and `npm run build` succeeds.
 - Not checked: lessons with real typists; they are compared on simulated typists only.
 - Source: [nickburser122/typing-practice](https://github.com/nickburser122/typing-practice)
+
+<a href="https://waymark-hazel.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/waymark-dark.svg"><img src="assets/waymark-light.svg" alt="Nine routes narrowing through six stages to one decision." width="100%"></picture></a>
 
 ### [Waymark](https://waymark-hazel.vercel.app)
 
@@ -63,6 +73,8 @@ A care-routing and clinic-flow tool. Every feature runs through one shared six-s
 - Not checked: the Chromium suites `npm run regression`, `a11y` and `perf`.
 - Source: [nickburser122/Waymark](https://github.com/nickburser122/Waymark)
 
+<a href="https://alt-plan-maker.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cadence-dark.svg"><img src="assets/cadence-light.svg" alt="Rows of strokes, each turned one step further than the last, like a rotation." width="100%"></picture></a>
+
 ### [Cadence](https://alt-plan-maker.vercel.app)
 
 Builds visit rotations for teams visiting facilities, in English and Arabic.
@@ -74,6 +86,8 @@ Builds visit rotations for teams visiting facilities, in English and Arabic.
 - Not checked: optimality beyond open seats and rest conflicts. The HTML test pages and `tests/ui-check.py`.
 - Source: [nickburser122/alt-plan-maker](https://github.com/nickburser122/alt-plan-maker)
 
+<a href="https://460-prices.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/daleel-dark.svg"><img src="assets/daleel-light.svg" alt="Two decrees. Each record traces back to one and carries a confidence tally." width="100%"></picture></a>
+
 ### [Daleel](https://460-prices.vercel.app)
 
 Searches 2,714 records from Egypt's Health Insurance Organization price lists (decrees 460/2024 and 996/2020), with a source and a confidence score on every amount.
@@ -83,6 +97,8 @@ Searches 2,714 records from Egypt's Health Insurance Organization price lists (d
 - Limits: beneficiary co-payments outside radiology are not covered, because decrees 282/1975 and 769/2009 were not provided. Meal prices, dye unit prices and the issue date of decree 460 are not in the source. Not installable; no service worker.
 - Checked 2026-11-30: the page loads in headless Chromium with no script error, and a search returns results. The repository has no tests; its README lists data checks without a date.
 - Source: [nickburser122/460-prices](https://github.com/nickburser122/460-prices)
+
+<a href="https://ag-search.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ag-search-dark.svg"><img src="assets/ag-search-light.svg" alt="Rows of capsules with one match and its near neighbours picked out." width="100%"></picture></a>
 
 ### [AG Search](https://ag-search.vercel.app)
 
@@ -94,6 +110,8 @@ Typo-tolerant lookup over 1,121 formulary items: 977 free and 144 paid with a pa
 - Checked 2026-11-30: the page loads in headless Chromium with no script error, and a search returns results. The repository has no tests.
 - Source: [nickburser122/AG-search](https://github.com/nickburser122/AG-search)
 
+<a href="https://bayan-mauve.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bayan-dark.svg"><img src="assets/bayan-light.svg" alt="Costs ranked from right to left, with a running total." width="100%"></picture></a>
+
 ### [Bayan](https://bayan-mauve.vercel.app)
 
 Analyses health-insurance pharmacy cost reports from xlsx, xls and xlsm files, in Arabic.
@@ -103,6 +121,8 @@ Analyses health-insurance pharmacy cost reports from xlsx, xls and xlsm files, i
 - Limits: the interface is Arabic and right-to-left only. A header mapping is not remembered per file layout, and filters are not kept in saved views. Not installable; no service worker.
 - Checked 2026-11-30: the page loads in headless Chromium with no script error. The repository has no tests.
 - Source: [nickburser122/bayan](https://github.com/nickburser122/bayan)
+
+<a href="https://duckbench.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/duckbench-dark.svg"><img src="assets/duckbench-light.svg" alt="Two routes from one table to another: a long one with many steps and a short one with few." width="100%"></picture></a>
 
 ### [Duckbench](https://duckbench.vercel.app)
 
